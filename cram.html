@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183f3e"><title>Flink 考前速记｜三套卷考点分级</title>
+<style>
+:root{--ink:#203b38;--teal:#1f655b;--muted:#516662;--rule:#cdd7ce;--paper:#faf9f3;--amber:#efc57d}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "DM Sans","Microsoft YaHei",system-ui,sans-serif}main,header>div,footer{width:min(1050px,100%);margin:auto;padding-inline:clamp(16px,4vw,44px)}header{background:#183f3e;color:#fffdf2}header>div{padding-block:30px 34px}header small,.k{font:700 13px/1.5 "IBM Plex Mono",monospace;letter-spacing:.09em}header small{color:#e8cb94}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(30px,4.9vw,56px);line-height:1.18;margin:12px 0}header p{color:#dce9df;max-width:65ch}.route{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:19px 0}.route a{background:#fffef9;border:1px solid var(--rule);border-top:4px solid var(--teal);border-radius:6px;padding:11px;text-decoration:none;color:var(--ink)}.route a:nth-child(2){border-top-color:#af7538}.route a:nth-child(3){border-top-color:#6c7793}.route b,.route small{display:block}.route small{color:var(--muted)}.guide{font-size:14px;color:var(--muted);margin-bottom:24px}.tier{margin:28px 0 16px;border-top:2px solid #284d47;padding-top:14px}.k{color:#346c5f}h2{font-size:clamp(23px,3vw,32px);line-height:1.35;margin:3px 0 5px}h3{font-size:20px;line-height:1.4;margin:0 0 8px}.reason{font-size:14px;color:var(--muted)}article,figure,section.quiz{background:#fffef9;border:1px solid var(--rule);border-radius:9px;padding:clamp(14px,2vw,22px);margin:12px 0}article p+p,figure p+p{margin-top:6px}b{font-weight:700}code{font:600 .92em/1.6 Consolas,monospace;overflow-wrap:anywhere;color:#17574c}table{width:100%;border-collapse:collapse;margin:9px 0;font-size:15px}td,th{padding:8px 9px;border-bottom:1px solid #d9e1d7;vertical-align:top;text-align:left;overflow-wrap:anywhere}thead th{background:#edf2e9;color:#31564d}tbody th{min-width:4em}tr:last-child td,tr:last-child th{border-bottom:0}.cue{border-left:3px solid #ba904d;padding:6px 11px;background:#faf3e4;margin-top:10px}.line{display:flex;align-items:stretch;gap:6px;margin:12px 0}.line>span{flex:1;background:#eaf2e8;border:1px solid #cad9cd;border-radius:5px;padding:7px 8px;text-align:center}.line i{align-self:center;font-style:normal;color:#52756a}.line small{display:block;color:#496059}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two>*{margin:0}.axis{display:grid;grid-template-columns:1fr 1fr 1fr;margin:14px 0 8px}.axis div{padding:7px 8px;border-top:6px solid #458474;background:#eff5eb}.axis div:nth-child(2){border-color:#c89847;background:#fbf0db}.axis div:nth-child(3){border-color:#7a8094;background:#eff0f5}.axis small{display:block}.wplot{position:relative;margin:10px 0;padding:4px 0;background:repeating-linear-gradient(90deg,transparent 0 calc(16.666% - 1px),#d5dfd3 calc(16.666% - 1px) 16.666%)}.wplot div{width:66.666%;text-align:center;border:1px solid #84a99a;border-radius:3px;background:#dcece1;margin:4px 0}.wplot div+div{margin-left:33.333%;background:#f7e6c7;border-color:#c9a777}.chip{font-size:13px;color:var(--muted)}a{color:var(--teal);text-underline-offset:3px}.quiz details{border-top:1px solid var(--rule);padding:9px 0}.quiz summary{cursor:pointer;font-weight:600}.quiz details p{color:var(--teal);padding-top:7px}footer{padding-block:12px 42px;color:var(--muted);font-size:14px}.call{display:inline-block;margin-top:7px}.mobile{display:none}@media(max-width:650px){.route{gap:5px}.route a{padding:8px 6px}.route small{font-size:12px}.two{display:block}.two>*+*{margin-top:12px}.line{gap:3px;flex-wrap:wrap}.line>span{flex:1 1 70px;padding:5px}.axis div{padding:5px;font-size:14px}td,th{padding:6px 4px;font-size:14px}.cases thead{display:none}.cases tr{display:block;border-top:1px solid var(--rule);padding:6px 0}.cases th,.cases td{display:block;border:none}.cases td:before{content:attr(data-label) "　";font-weight:bold;color:#497267}.mobile{display:inline}}@media print{header{background:white;color:black}header small,header p{color:#333}.route,footer a,.quiz button{display:none}main,header>div,footer{width:100%;padding-inline:0}body{font-size:11pt}article,figure,table tr,.quiz details{break-inside:avoid}.tier,h3{break-after:avoid}.two{display:block}.two>*{margin-block:8px}.tier{margin-top:14px}article,figure{padding:10px}}
+</style></head><body>
+<header><div><small>大数据实时计算　/　期末复习</small><h1>Flink 考前速记</h1><p>每套 60 分。综合应用 12 分，程序分析 4 分，简答 5 分。先练能写出整条计算流程的考点，再补客观题里的方法名。</p></div></header>
+<main><nav class="route" aria-label="按优先级跳转"><a href="#a"><b>A　必须掌握</b><small>能画、能算、能写流程</small></a><a href="#b"><b>B　重点会辨</b><small>能选型、能解释差别</small></a><a href="#c"><b>C　考前速背</b><small>能默写名称与用途</small></a></nav>
+<p class="guide">分级依据是这三套复习卷的重复考法、题型和分值。A 是本卷范围内优先级最高的内容，实际考试范围以老师要求为准。</p>
+
+<section class="tier" id="a"><div class="k">A级　/　优先练到能默写</div><h2>三条主线：时间窗口、业务分流、故障恢复</h2><p class="reason">三套的 12 分综合题都考事件时间、开窗聚合、异常分流和结果写入。卷一、二的程序题考窗口；卷三的程序题和简答题都考检查点。</p></section>
+<article><h3>1　时间窗口：先判归属，再判能不能补算</h3>
+<table><thead><tr><th>题干信号</th><th>选什么</th><th>必须会判</th></tr></thead><tbody>
+<tr><th>每 5 分钟分段统计</th><td>滚动 Tumbling</td><td>固定长度、首尾相接。[10:00, 10:05) 不含 10:05 整。</td></tr>
+<tr><th>每分钟看最近 5 分钟</th><td>滑动 Sliding</td><td>长度 5、步长 1。步长小于长度才重叠，一条记录可入多个窗。</td></tr>
+<tr><th>用户一段连续活动</th><td>会话 Session</td><td>按空闲间隔 gap 分段，长度随活动变化。</td></tr></tbody></table>
+<div class="two"><figure><figcaption><b>看图区分长度和步长</b></figcaption><div class="wplot"><div>[0, 4) 分钟</div><div>[2, 6) 分钟</div></div><p>长度 4、步长 2。第 3 分钟的订单落入两个窗口，各算一次。</p></figure>
+<figure><figcaption><b>卷一程序题的两处数字</b></figcaption><p><code>SlidingEventTimeWindows.of(<br>　Time.minutes(5), Time.minutes(1))</code></p><p>先写“看多久”，再写“隔多久看一次”。</p></figure></div>
+<p class="cue"><b>背四句话：</b>业务时间戳定归属；水位线到窗尾触发首算；<code>allowedLateness</code> 决定首算后保留多久；状态清理后，超限数据可进迟到侧流。</p>
+<figure><figcaption><b>同一条 10:00:40 的日志，什么时候还能计入？</b></figcaption><p>所属窗 [10:00, 10:01)，允许迟到 10 秒。下面比较的是日志到达时的<b>水位线</b>。</p>
+<div class="axis"><div><b>10:00:55</b><small>尚未首算 → 正常计入</small></div><div><b>10:01:05</b><small>状态还在 → 补算更新</small></div><div><b>10:01:12</b><small>已清理 → 进已配置侧流</small></div></div>
+<p class="chip">按默认事件时间触发器、整秒举例。乱序界 5 秒调的是水位线滞后；宽限 10 秒调的是窗口清理。多个活跃输入的水位线通常取最小值。</p></figure></article>
+<article><h3>2　综合题：把题干翻译成这六步</h3>
+<div class="line" aria-label="综合题答题顺序"><span>Kafka 接入</span><i>→</i><span>取业务时间<small>设水位线</small></span><i>→</i><span>异常分流</span><i>→</i><span>keyBy 分组</span><i>→</i><span>开窗＋宽限</span><i>→</i><span>聚合写出</span></div>
+<table class="cases"><thead><tr><th>卷别</th><th>分组、窗口、宽限</th><th>异常怎么走</th><th>主流算什么 → 写到哪</th></tr></thead><tbody>
+<tr><th>一 · 门禁</th><td data-label="窗口">楼栋；滚动 3 分；8 秒</td><td data-label="分流">非法卡只进审计侧流</td><td data-label="结果">合法刷卡人次 → Elasticsearch</td></tr>
+<tr><th>二 · 交易</th><td data-label="窗口">商户；滑动 5 分 / 步长 1 分；10 秒</td><td data-label="分流">单笔 &gt;10 万额外告警，仍计入总额</td><td data-label="结果">交易金额求和 → HBase</td></tr>
+<tr><th>三 · 播放</th><td data-label="窗口">视频；滚动 2 分；5 秒</td><td data-label="分流">先按（用户，视频）查 1 秒内重复；重复只进侧流</td><td data-label="结果">有效播放次数 → ClickHouse</td></tr></tbody></table>
+<p><b>侧输出三步：</b><code>OutputTag</code> 定义标签 → <code>ctx.output(tag, x)</code> 发出 → <code>getSideOutput(tag)</code> 取回。主流用 <code>out.collect(x)</code>。窗口自动收超限数据用 <code>sideOutputLateData(tag)</code>。</p>
+<p class="cue"><b>最容易丢分的区别：</b>门禁、播放要排除无效记录；交易要保留大额记录。12 万 + 3 万 = 总额 15 万，另有 1 条告警。播放先用组合键查重，再按视频键计数。</p></article>
+<article><h3>3　故障恢复：快照、重放、外部提交</h3>
+<div class="line"><span>协调器触发</span><i>→</i><span>源记录位点<small>发同编号 Barrier</small></span><i>→</i><span>算子快照<small>对齐模式等屏障</small></span><i>→</i><span>全部确认<small>本次才算成功</small></span></div>
+<table><thead><tr><th>区分对象</th><th>记忆线索</th><th>典型问法</th></tr></thead><tbody>
+<tr><th>Checkpoint / Savepoint</th><td>故障续算 / 计划迁移</td><td>前者通常系统周期触发，恢复最近成功的一次；后者通常手动触发、可长期保留，升级或调并行度时指定恢复。</td></tr>
+<tr><th>Barrier / Watermark</th><td>快照编号 / 事件时间</td><td>双输入对齐时，先到屏障的通道暂缓处理屏障后记录，另一通道继续追到同编号。</td></tr>
+<tr><th>状态后端 / 快照存储</th><td>运行时放哪 / 故障后去哪读</td><td>卷三程序：HashMapStateBackend 管堆上工作状态；CheckpointStorage 指定 HDFS 持久化位置。</td></tr>
+<tr><th>内部 / 端到端仅一次</th><td>状态正确 / 外部结果也正确</td><td>卷中标准组合：Source 可重放 + 一致性 Checkpoint + Sink 两阶段提交。满足业务条件的幂等写也可实现等效结果。</td></tr></tbody></table>
+<p class="cue"><b>卷三数字这样背：</b>60 秒是目标周期；30 秒从“上次完成”起算；120 秒是单次超时。单并发下，第 0 秒启动、第 50 秒完成，下一次最早 <b>max(60, 50 + 30) = 80 秒</b>。</p></article>
+<section class="tier" id="b"><div class="k">B级　/　见到题干能选对</div><h2>把容易混的概念放在一起记</h2><p class="reason">卷一简答直接考 union 与 connect；卷二简答直接考三种窗口（见 A1）。状态、并行度和动态表在填空、选择、判断中反复出现。</p></section>
+<article><h3>4　算子怎么选？先数输出，再看两路输入</h3>
+<table><thead><tr><th>看到这个动作</th><th>写这个词</th><th>一眼区分</th></tr></thead><tbody>
+<tr><th>每条转换一次</th><td><code>map</code></td><td>1 → 1。把 "A B" 变成数组 [A,B]，下游仍只收到 <b>1 条</b>。</td></tr>
+<tr><th>一行拆出多个词</th><td><code>flatMap</code></td><td>1 → 0…N。每次 collect 发 1 条；逐词发出 A、B 就是 <b>2 条</b>。</td></tr>
+<tr><th>只保留合格记录</th><td><code>filter</code></td><td>1 → 0 或 1。通过时保留原记录。</td></tr>
+<tr><th>同类数据汇总</th><td><code>union</code></td><td>两条或更多同型流 → 一条 DataStream。例：两地订单合并。跨流不保证全局有序。</td></tr>
+<tr><th>两路分别处理</th><td><code>connect</code></td><td>两条流，类型可异也可同 → ConnectedStreams。例：规则流更新规则，订单流应用规则。</td></tr>
+<tr><th>同键记录匹配成对</th><td><code>join</code></td><td>有配对条件，如订单号相同并满足窗口条件，才输出匹配结果。</td></tr></tbody></table>
+<p class="cue"><b>卷一 5 分简答：</b>按“几条流 → 类型要求 → 返回什么 → 怎么处理 → 各举一例”复述 union / connect。</p></article>
+<article><h3>5　状态与聚合：先问“替谁记”，再问“记多少”</h3>
+<table><thead><tr><th>要区分</th><th>背这一句</th><th>用例检验</th></tr></thead><tbody>
+<tr><th>键控 / 算子状态</th><td>Keyed State 每个 key 一份；Operator State 每个并行实例一份。</td><td>设备 A、B、A 到达，同一实例也能分别记成 A=2、B=1。</td></tr>
+<tr><th>增量 / 全量</th><td>AggregateFunction 逐条更新累加器；ProcessWindowFunction 单用可遍历全窗、访问起止时间。</td><td>求均值记 (sum,count)；还要窗口起点，就先 aggregate，再用窗口函数补边界。</td></tr>
+<tr><th>事件 / 处理时间定时器</th><td>按 key 注册。事件时间看水位线，处理时间看机器时钟；到期进 <code>onTimer</code>。</td><td>水位线停住，即使墙上时钟走了一分钟，事件时间定时器也可能还没触发。</td></tr></tbody></table></article>
+<article><h3>6　并行、分区、背压：数副本，看去向，找瓶颈</h3>
+<table><thead><tr><th>题干</th><th>应答</th></tr></thead><tbody>
+<tr><th>某算子几个副本？资源在哪？</th><td>副本数叫并行度。TaskManager 提供 Slot；同作业同共享组的不同算子子任务可共享 Slot。默认共享且资源充分，Source(2) → Map(2) → Sink(4) 理想用 4 个 Slot。</td></tr>
+<tr><th>如何设置并行度？</th><td>提交用 <code>-p</code>、环境设默认值、算子用 <code>setParallelism</code> 单设。并行度相同且默认 forward 传输时，map 可一对一连接上下游。</td></tr>
+<tr><th>按键 / 轮询 / 随机？</th><td><code>keyBy</code> 让同键到同一负责实例；<code>rebalance</code> 轮询分发；<code>shuffle</code> 随机分发。按商户记总额要保住商户键。</td></tr>
+<tr><th>下游写不动，上游在等？</th><td>背压从下游向上游传。先查 Sink 写速率、批量和并发，再查热点 key 与瓶颈并行度。背压表现为阻塞；单纯增加上游并行度不能解除写库限速。</td></tr></tbody></table></article>
+
+<section class="tier" id="c"><div class="k">C级　/　最后一遍默写</div><h2>看到关键词，写出准确名称</h2><p class="reason">这些词主要拿填空、判断和术语分。先遮住右栏，逐行口答。</p></section>
+<article><table><thead><tr><th>题干关键词</th><th>该写什么</th></tr></thead><tbody>
+<tr><th>给流提取时间戳、生成水位线</th><td><code>assignTimestampsAndWatermarks</code>；Source 或中间 DataStream 都可设置。</td></tr>
+<tr><th>生命周期、初始化资源</th><td><code>RichFunction</code> 提供 <code>open</code>、<code>close</code>，可取 RuntimeContext。</td></tr>
+<tr><th>单独成链 / 从这里开启新链</th><td><code>disableChaining()</code> / <code>startNewChain()</code>。</td></tr>
+<tr><th>持续查询，结果随输入更新</th><td>动态表 Dynamic Table。关系查询用 Table API / SQL；写回目标表用 <code>INSERT INTO</code>。</td></tr>
+<tr><th>固定间隔、最多重试几次</th><td>固定延迟重启 <code>fixed-delay</code>。重启策略决定何时再试，快照决定从哪里接着算。</td></tr>
+<tr><th>HTTP 管理接口 / 页面看执行图与背压</th><td>REST API / Web UI。</td></tr>
+<tr><th>事件驱动 / 窗口分配器</th><td>事件到达触发处理 / Window Assigner 决定进哪个窗。Trigger 决定何时触发。</td></tr></tbody></table></article>
+
+<section class="quiz" id="quiz"><h2>闭卷验收</h2><p class="reason">先说答案，再点题目核对。卡住哪题，就回看对应等级。</p>
+<details><summary>A　10:00:40 的日志在水位线 10:01:05 时到达。1 分钟滚动窗，宽限 10 秒，去哪里？</summary><p>进 [10:00,10:01) 的原窗口补算。首次结果已出，状态仍保留。若宽限改为 0，配置了迟到侧流就进侧流。</p></details>
+<details><summary>A　不看表，写出三套综合题的键、窗口参数、异常去向和 Sink。</summary><p>门禁：楼栋、滚动 3 分、宽限 8 秒、非法卡只旁路、ES。交易：商户、滑动 5 分 / 步长 1 分、宽限 10 秒、大额双路、HBase。播放：组合键查重再按视频计数、滚动 2 分、宽限 5 秒、重复只旁路、ClickHouse。</p></details>
+<details><summary>A　检查点 #7 已完成，#8 只收到一路屏障。此时失败，从哪恢复？</summary><p>从 #7 的状态和对应源位点恢复并重放。对齐模式下 #8 还在等其他输入的同编号屏障，也尚未得到全作业完成确认。</p></details>
+<details><summary>B　把一行拆词后想数词频，依次用哪四步？</summary><p>flatMap 逐词发出 → map 变成 (词,1) → keyBy 按词分组 → sum 或 reduce 累加。若拆词只返回一个数组，下游拿到的仍是一条数组记录。</p></details>
+<details><summary>B　订单流和规则流需要不同处理逻辑；两地的同型订单只要汇总。各选什么？</summary><p>前者 connect，保留两路身份；后者 union，合成一条同类型数据流。</p></details>
+<details><summary>C　“持续查询的结果、写入目标表、按固定间隔重试”，三个关键词怎么写？</summary><p>动态表、INSERT INTO、fixed-delay 重启策略。</p></details>
+</section></main><footer>依据《大数据实时计算（Flink）期末复习题》三套卷及附带评分要点整理。<br><a class="call" href="index.html">需要查原题时，打开逐题讲义 →</a></footer>
+<script>
+let previouslyOpen = [];
+window.addEventListener('beforeprint', () => {
+  previouslyOpen = [...document.querySelectorAll('details')].map(item => [item, item.open]);
+  previouslyOpen.forEach(([item]) => item.open = true);
+});
+window.addEventListener('afterprint', () => previouslyOpen.forEach(([item, open]) => item.open = open));
+</script></body></html>
