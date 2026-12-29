@@ -4,23 +4,1119 @@
 :root{--ink:#203b38;--teal:#1f655b;--muted:#516662;--rule:#cdd7ce;--paper:#faf9f3;--amber:#efc57d}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "DM Sans","Microsoft YaHei",system-ui,sans-serif}main,header>div,footer{width:min(1050px,100%);margin:auto;padding-inline:clamp(16px,4vw,44px)}header{background:#183f3e;color:#fffdf2}header>div{padding-block:30px 34px}header small,.k{font:700 13px/1.5 "IBM Plex Mono",monospace;letter-spacing:.09em}header small{color:#e8cb94}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(30px,4.9vw,56px);line-height:1.18;margin:12px 0}header p{color:#dce9df;max-width:65ch}.route{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:19px 0}.route a{background:#fffef9;border:1px solid var(--rule);border-top:4px solid var(--teal);border-radius:6px;padding:11px;text-decoration:none;color:var(--ink)}.route a:nth-child(2){border-top-color:#af7538}.route a:nth-child(3){border-top-color:#6c7793}.route b,.route small{display:block}.route small{color:var(--muted)}.guide{font-size:14px;color:var(--muted);margin-bottom:24px}.tier{margin:28px 0 16px;border-top:2px solid #284d47;padding-top:14px}.k{color:#346c5f}h2{font-size:clamp(23px,3vw,32px);line-height:1.35;margin:3px 0 5px}h3{font-size:20px;line-height:1.4;margin:0 0 8px}.reason{font-size:14px;color:var(--muted)}article,figure,section.quiz{background:#fffef9;border:1px solid var(--rule);border-radius:9px;padding:clamp(14px,2vw,22px);margin:12px 0}article p+p,figure p+p{margin-top:6px}b{font-weight:700}code{font:600 .92em/1.6 Consolas,monospace;overflow-wrap:anywhere;color:#17574c}table{width:100%;border-collapse:collapse;margin:9px 0;font-size:15px}td,th{padding:8px 9px;border-bottom:1px solid #d9e1d7;vertical-align:top;text-align:left;overflow-wrap:anywhere}thead th{background:#edf2e9;color:#31564d}tbody th{min-width:4em}tr:last-child td,tr:last-child th{border-bottom:0}.cue{border-left:3px solid #ba904d;padding:6px 11px;background:#faf3e4;margin-top:10px}.line{display:flex;align-items:stretch;gap:6px;margin:12px 0}.line>span{flex:1;background:#eaf2e8;border:1px solid #cad9cd;border-radius:5px;padding:7px 8px;text-align:center}.line i{align-self:center;font-style:normal;color:#52756a}.line small{display:block;color:#496059}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two>*{margin:0}.axis{display:grid;grid-template-columns:1fr 1fr 1fr;margin:14px 0 8px}.axis div{padding:7px 8px;border-top:6px solid #458474;background:#eff5eb}.axis div:nth-child(2){border-color:#c89847;background:#fbf0db}.axis div:nth-child(3){border-color:#7a8094;background:#eff0f5}.axis small{display:block}.wplot{position:relative;margin:10px 0;padding:4px 0;background:repeating-linear-gradient(90deg,transparent 0 calc(16.666% - 1px),#d5dfd3 calc(16.666% - 1px) 16.666%)}.wplot div{width:66.666%;text-align:center;border:1px solid #84a99a;border-radius:3px;background:#dcece1;margin:4px 0}.wplot div+div{margin-left:33.333%;background:#f7e6c7;border-color:#c9a777}.chip{font-size:13px;color:var(--muted)}a{color:var(--teal);text-underline-offset:3px}.quiz details{border-top:1px solid var(--rule);padding:9px 0}.quiz summary{cursor:pointer;font-weight:600}.quiz details p{color:var(--teal);padding-top:7px}footer{padding-block:12px 42px;color:var(--muted);font-size:14px}.call{display:inline-block;margin-top:7px}.mobile{display:none}@media(max-width:650px){.route{gap:5px}.route a{padding:8px 6px}.route small{font-size:12px}.two{display:block}.two>*+*{margin-top:12px}.line{gap:3px;flex-wrap:wrap}.line>span{flex:1 1 70px;padding:5px}.axis div{padding:5px;font-size:14px}td,th{padding:6px 4px;font-size:14px}.cases thead{display:none}.cases tr{display:block;border-top:1px solid var(--rule);padding:6px 0}.cases th,.cases td{display:block;border:none}.cases td:before{content:attr(data-label) "　";font-weight:bold;color:#497267}.mobile{display:inline}}@media print{header{background:white;color:black}header small,header p{color:#333}.route,footer a,.quiz button{display:none}main,header>div,footer{width:100%;padding-inline:0}body{font-size:11pt}article,figure,table tr,.quiz details{break-inside:avoid}.tier,h3{break-after:avoid}.two{display:block}.two>*{margin-block:8px}.tier{margin-top:14px}article,figure{padding:10px}}
 
 .score{display:flex;height:16px;overflow:hidden;border-radius:5px;margin:12px 0 6px}.score i{display:block;border-right:2px solid white}.score i:nth-child(1){background:#28675b;flex:33}.score i:nth-child(2){background:#84a496;flex:11}.score i:nth-child(3){background:#b6824f;flex:4}.score i:nth-child(4){background:#dfbb78;flex:12}.legend{font-size:14px;color:var(--muted)}.audit{margin:12px 0}.audit summary,.source summary{cursor:pointer;color:#245c51;font-weight:650}.evidence{display:flex;flex-wrap:wrap;gap:5px 12px;align-items:center;font-size:13px;margin:10px 0 0}.evidence>a{white-space:nowrap}.keyline{padding:7px 10px;background:#edf3e9;border-radius:5px;margin:8px 0}.qtype{font:700 12px/1.5 Consolas,monospace;color:#39655c}.audit td{font-size:14px}.audit details{margin:6px 0}.audit details a{display:inline-block;margin:3px 7px}.tier{scroll-margin-top:8px}.sources{margin:12px 0}article>h3{color:#244a44}.jumpbar{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:14px;margin:9px 0}.reason{max-width:80ch}
-</style></head><body><header><div><small>大数据实时计算　/　三套期末复习卷</small><h1>Flink 考前速记</h1><p>先拿稳填空、选择和判断，再把同一组知识写成名词解释、简答和代码答案。</p></div></header><main><nav class="route" aria-label="复习顺序"><a href="#a"><b>A　整卷核心</b><small>会填、会判、能复述</small></a><a href="#b"><b>B　专项细节</b><small>读参数、套场景</small></a><a href="#c"><b>C　零散考点</b><small>考前核对名称</small></a></nav>
-<figure><figcaption><b>每套 60 分怎么分？</b></figcaption><div class="score" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="legend"><b>客观题 33</b>（填空 8 ＋ 单选 16 ＋ 判断 9）　·　名词解释 6 ＋ 简答 5　·　程序 4　·　综合 12</p></figure><section class="tier" id="a"><div class="k">第一轮　/　A 级</div><h2>跨题型反复考的六组基础</h2><p class="reason">按三套原题排序：同一个知识点反复出现在客观题中，或还要用来解释、比较、读程序，就放进 A。B 补具体参数与应用步骤，C 收窄到少数独立记忆项。</p>
-<nav class="jumpbar" aria-label="A级考点"><a href="#a1">算子与合流</a><a href="#a2">时间与窗口</a><a href="#a3">状态与定时器</a><a href="#a4">快照与重启</a><a href="#a5">并行与背压</a><a href="#a6">流表与 SQL</a><a href="#explain">六个名词 / 三道简答</a></nav></section><details class="audit"><summary>A 级对应哪些客观题？三卷共 59 / 66 道，点开核对</summary><p>按每道原题的主要考点归一档，一道只算一次。下表数的是题目，不是分数或实考命中率。</p><table><thead><tr><th>A级主考点</th><th>填空</th><th>单选</th><th>判断</th></tr></thead><tbody><tr><th>卷一</th><td>8/8</td><td>7/8</td><td>5/6</td></tr><tr><th>卷二</th><td>8/8</td><td>8/8</td><td>6/6</td></tr><tr><th>卷三</th><td>6/8</td><td>7/8</td><td>4/6</td></tr></tbody></table><details><summary>卷一 · 查看对应题号</summary><p><b>A</b>　<a href="index.html#s1-1-1">卷一·填1</a>　<a href="index.html#s1-1-2">卷一·填2</a>　<a href="index.html#s1-1-3">卷一·填3</a>　<a href="index.html#s1-1-4">卷一·填4</a>　<a href="index.html#s1-1-5">卷一·填5</a>　<a href="index.html#s1-1-6">卷一·填6</a>　<a href="index.html#s1-1-7">卷一·填7</a>　<a href="index.html#s1-1-8">卷一·填8</a>　<a href="index.html#s1-2-1">卷一·选1</a>　<a href="index.html#s1-2-2">卷一·选2</a>　<a href="index.html#s1-2-3">卷一·选3</a>　<a href="index.html#s1-2-4">卷一·选4</a>　<a href="index.html#s1-2-6">卷一·选6</a>　<a href="index.html#s1-2-7">卷一·选7</a>　<a href="index.html#s1-2-8">卷一·选8</a>　<a href="index.html#s1-3-1">卷一·判1</a>　<a href="index.html#s1-3-3">卷一·判3</a>　<a href="index.html#s1-3-4">卷一·判4</a>　<a href="index.html#s1-3-5">卷一·判5</a>　<a href="index.html#s1-3-6">卷一·判6</a></p><p><b>B</b>　无</p><p><b>C</b>　<a href="index.html#s1-2-5">卷一·选5</a>　<a href="index.html#s1-3-2">卷一·判2</a></p></details><details><summary>卷二 · 查看对应题号</summary><p><b>A</b>　<a href="index.html#s2-1-1">卷二·填1</a>　<a href="index.html#s2-1-2">卷二·填2</a>　<a href="index.html#s2-1-3">卷二·填3</a>　<a href="index.html#s2-1-4">卷二·填4</a>　<a href="index.html#s2-1-5">卷二·填5</a>　<a href="index.html#s2-1-6">卷二·填6</a>　<a href="index.html#s2-1-7">卷二·填7</a>　<a href="index.html#s2-1-8">卷二·填8</a>　<a href="index.html#s2-2-1">卷二·选1</a>　<a href="index.html#s2-2-2">卷二·选2</a>　<a href="index.html#s2-2-3">卷二·选3</a>　<a href="index.html#s2-2-4">卷二·选4</a>　<a href="index.html#s2-2-5">卷二·选5</a>　<a href="index.html#s2-2-6">卷二·选6</a>　<a href="index.html#s2-2-7">卷二·选7</a>　<a href="index.html#s2-2-8">卷二·选8</a>　<a href="index.html#s2-3-1">卷二·判1</a>　<a href="index.html#s2-3-2">卷二·判2</a>　<a href="index.html#s2-3-3">卷二·判3</a>　<a href="index.html#s2-3-4">卷二·判4</a>　<a href="index.html#s2-3-5">卷二·判5</a>　<a href="index.html#s2-3-6">卷二·判6</a></p><p><b>B</b>　无</p><p><b>C</b>　无</p></details><details><summary>卷三 · 查看对应题号</summary><p><b>A</b>　<a href="index.html#s3-1-1">卷三·填1</a>　<a href="index.html#s3-1-3">卷三·填3</a>　<a href="index.html#s3-1-4">卷三·填4</a>　<a href="index.html#s3-1-6">卷三·填6</a>　<a href="index.html#s3-1-7">卷三·填7</a>　<a href="index.html#s3-1-8">卷三·填8</a>　<a href="index.html#s3-2-1">卷三·选1</a>　<a href="index.html#s3-2-2">卷三·选2</a>　<a href="index.html#s3-2-3">卷三·选3</a>　<a href="index.html#s3-2-4">卷三·选4</a>　<a href="index.html#s3-2-5">卷三·选5</a>　<a href="index.html#s3-2-6">卷三·选6</a>　<a href="index.html#s3-2-8">卷三·选8</a>　<a href="index.html#s3-3-1">卷三·判1</a>　<a href="index.html#s3-3-2">卷三·判2</a>　<a href="index.html#s3-3-3">卷三·判3</a>　<a href="index.html#s3-3-4">卷三·判4</a></p><p><b>B</b>　<a href="index.html#s3-1-2">卷三·填2</a>　<a href="index.html#s3-3-5">卷三·判5</a>　<a href="index.html#s3-3-6">卷三·判6</a></p><p><b>C</b>　<a href="index.html#s3-1-5">卷三·填5</a>　<a href="index.html#s3-2-7">卷三·选7</a></p></details></details><article id="a1"><div class="qtype">A1　整卷核心</div><h3>算子、合流与侧输出</h3><p class="keyline">先数一条输入产生几条输出；再看多条流要合在一起，还是分别处理。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>转换 / 拆开 / 筛选</th><td><code>map</code>：1 → 1，可换类型；<code>flatMap</code>：1 → 0…N，collect 几次就发几条；<code>filter</code>：1 → 0 或 1，保留原记录。把一句话转成一个数组仍是 1 条记录。</td></tr><tr><th>多地同类型日志合并</th><td><code>union</code>：两条或更多同类型流 → 普通 DataStream，统一处理。跨输入不保证全局时间顺序。</td></tr><tr><th>订单流连接规则流</th><td><code>connect</code>：两条流，类型可不同 → ConnectedStreams；CoProcessFunction 等函数分别处理两侧。</td></tr><tr><th>异常要单独输出</th><td><code>OutputTag</code> 定义 → <code>ctx.output(tag,x)</code> 发出 → <code>getSideOutput(tag)</code> 取回。可有多个标签，侧流类型可不同。是否也进主流，看有没有 <code>out.collect(x)</code>。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-1">卷一·填1</a> <a href="index.html#s1-2-2">卷一·选2</a> <a href="index.html#s1-3-1">卷一·判1</a> <a href="index.html#s1-4-1">卷一·名1</a> <a href="index.html#s1-5-1">卷一·简1</a> <a href="index.html#s2-7-3">卷二·综3</a></p></article><article id="a2"><div class="qtype">A2　整卷核心</div><h3>时间与窗口：归哪一窗，何时出结果</h3><p class="keyline">时间戳定归属，水位线推首算，宽限管补算。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>业务发生时 / 机器处理时</th><td>事件时间取刷卡、下单、播放发生时刻。处理时间取执行算子的系统时间；网络积压可能让同一事件跨窗。</td></tr><tr><th>分配时间戳并生成水位线</th><td><code>assignTimestampsAndWatermarks</code>，可在源或中间流设置。水位线可周期发射，也可按事件生成；多路活跃输入通常取最小进度。</td></tr><tr><th>每隔一段 / 最近一段 / 连续活动</th><td><b>滚动</b>：固定、不重叠，每整分钟计数。<b>滑动</b>：长度＋步长，如每分钟看最近 5 分钟。<b>会话</b>：按空闲间隔 gap 切分，如一次浏览。</td></tr><tr><th>已过窗尾，还有晚来的数据</th><td><code>allowedLateness</code> 保留窗口状态，默认事件时间触发器可补算。清理后配 <code>sideOutputLateData</code> 收超限数据；宽限默认 0。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-4">卷一·填4</a> <a href="index.html#s1-3-4">卷一·判4</a> <a href="index.html#s2-2-3">卷二·选3</a> <a href="index.html#s2-4-1">卷二·名1</a> <a href="index.html#s2-5-1">卷二·简1</a> <a href="index.html#s1-6-1">卷一·程1</a> <a href="index.html#s2-6-2">卷二·程2</a></p></article><article id="a3"><div class="qtype">A3　整卷核心</div><h3>状态、窗口函数与定时器</h3><p class="keyline">状态问“替谁记”，聚合问“记多少”，定时器问“看哪只钟”。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>键控状态 / 算子状态</th><td>依据是<b>作用范围</b>。Keyed State 在 keyBy 后按键隔离，一键一份；Operator State 按并行实例保存，也能参加快照。</td></tr><tr><th>逐条累计 / 全窗处理</th><td><code>AggregateFunction</code> 增量维护累加器；<code>ProcessWindowFunction</code> 单用可遍历全窗并读起止时间。联用时先聚合，再补窗口信息。</td></tr><tr><th>事件时间定时 / 处理时间定时</th><td>在键控上下文用 <code>timerService()</code> 注册。事件时间等水位线，处理时间等机器时钟；到期 <code>onTimer</code> 可读写当前 key 的状态并输出。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-5">卷一·填5</a> <a href="index.html#s2-1-6">卷二·填6</a> <a href="index.html#s2-2-4">卷二·选4</a> <a href="index.html#s2-2-5">卷二·选5</a> <a href="index.html#s2-3-4">卷二·判4</a> <a href="index.html#s2-4-2">卷二·名2</a></p></article><article id="a4"><div class="qtype">A4　整卷核心</div><h3>快照、屏障、重启与仅一次</h3><p class="keyline">重启策略决定何时再试；检查点决定从哪续算。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>Checkpoint / Savepoint</th><td>共同点：都是一致状态快照。前者通常周期触发，故障从最近<b>成功完成</b>的一次恢复；后者通常手动触发、长期保留，适合升级、迁移、调整并行度。</td></tr><tr><th>Barrier / Watermark</th><td>Barrier 带检查点编号，划分快照边界；Watermark 表示事件时间进度。对齐时先到屏障的通道暂缓消费屏障后的数据，其他通道继续处理。</td></tr><tr><th>固定间隔、最大重试次数</th><td><code>fixed-delay</code>（固定延迟重启）；还能按失败率重启或禁用重启。</td></tr><tr><th>端到端 Exactly-Once</th><td>卷内标准组合：<b>Source 可重放＋一致性 Checkpoint＋Sink 两阶段提交</b>。重试后外部结果等效一次。满足业务条件的幂等写也能达到等效结果。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s3-1-3">卷三·填3</a> <a href="index.html#s3-2-8">卷三·选8</a> <a href="index.html#s3-3-4">卷三·判4</a> <a href="index.html#s3-4-2">卷三·名2</a> <a href="index.html#s3-5-1">卷三·简1</a> <a href="index.html#s1-7-4">卷一·综4</a></p></article><article id="a5"><div class="qtype">A5　整卷核心</div><h3>并行度、分区、Slot 与背压</h3><p class="keyline">并行度数副本，Slot 数资源；背压沿数据流反方向传。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>给谁设并行度</th><td>作业提交用 <code>-p</code>，环境可设默认值，指定算子用 <code>setParallelism</code>。扩缩容可从 Savepoint 以新并行度恢复。</td></tr><tr><th>map / keyBy / rebalance / shuffle</th><td>上下游并行度相同并走 forward 时，map 可一对一传输。keyBy 按键分区，rebalance 轮询，shuffle 随机。</td></tr><tr><th>TaskManager / Slot</th><td>TaskManager 是工作进程，Slot 是资源单元；同一作业、同一共享组的不同算子子任务可以共享 Slot。</td></tr><tr><th>上游发不动</th><td>下游消费慢 → 缓冲积压 → 上游受阻。背压本身不等于丢数据。提高并行度可能提升吞吐，也增加资源开销；若瓶颈在写库或热点 key，吞吐未必提高。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-2">卷一·填2</a> <a href="index.html#s1-2-1">卷一·选1</a> <a href="index.html#s2-1-5">卷二·填5</a> <a href="index.html#s2-3-6">卷二·判6</a> <a href="index.html#s3-2-4">卷三·选4</a> <a href="index.html#s3-2-6">卷三·选6</a> <a href="index.html#s3-3-2">卷三·判2</a></p></article><article id="a6"><div class="qtype">A6　整卷核心</div><h3>动态表与 SQL</h3><p class="keyline">连续到来的记录可以改变同一行的值。北京计数从 1 变 2，就是动态表的一次更新。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>声明式查询 / 持续变化的结果</th><td>填 <b>Table API / SQL</b>、<b>动态表（Dynamic Table）</b>。既支持流也支持批；同一作业可以在流与表之间转换。</td></tr><tr><th>写入外部目标表</th><td><code>INSERT INTO 目标表 SELECT ...</code>。查询结果包含更新时，要用能表达更新的 changelog 或相应 Sink。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-8">卷一·填8</a> <a href="index.html#s1-2-8">卷一·选8</a> <a href="index.html#s2-1-8">卷二·填8</a> <a href="index.html#s2-2-8">卷二·选8</a> <a href="index.html#s3-1-6">卷三·填6</a></p></article><article id="explain"><h3>名词解释 6 分：每个词答“是什么＋怎么工作＋用途”</h3><table><thead><tr><th>原卷</th><th>两个词，各 3 分</th></tr></thead><tbody><tr><th>卷一</th><td><b>侧输出流</b>：在处理函数中按 OutputTag 分流，getSideOutput 取回，用于告警或脏数据。<br><b>事件驱动</b>：外部事件到达就触发处理并更新状态，如订单一到就累计金额。</td></tr><tr><th>卷二</th><td><b>窗口分配器</b>：按规则把元素分给一个或多个窗口，如 6 分钟长、3 分钟滑一次；触发器决定何时输出。<br><b>定时器</b>：按键注册一个时间点，事件时间或处理时间到点后由 onTimer 回调，如设备超时告警。</td></tr><tr><th>卷三</th><td><b>检查点屏障</b>：Source 向流中注入带编号的标记，划分快照边界；对齐模式下等待各输入的同编号屏障。<br><b>重启策略</b>：定义失败后是否、何时以及可尝试多少次重启，例如固定延迟重试，再从可用快照续算。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-4-2">卷一·名2</a> <a href="index.html#s2-4-2">卷二·名2</a> <a href="index.html#s3-4-1">卷三·名1</a></p></article><article><h3>简答 5 分：三套分别默写这三段</h3><table><thead><tr><th>原题</th><th>答题顺序</th></tr></thead><tbody><tr><th>卷一 · 双流</th><td>union：多条、同型、合成普通流，例如两地日志。connect：两条、可异型、保留两侧分别处理，例如订单＋规则。</td></tr><tr><th>卷二 · 窗口</th><td>滚动＝固定不重叠＋整分钟订单量；滑动＝长度和步长＋每分钟看最近 5 分钟成交额；会话＝空闲间隔＋一次连续浏览。三种都要举例。</td></tr><tr><th>卷三 · 检查点</th><td>协调器触发 → Source 记录位点并插入屏障 → 算子按一致边界快照 → 全部持久化确认才算成功 → 故障时取最近成功快照、恢复状态和源位点并重放。多输入对齐防止某一路提前算入屏障后的数据。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-5-1">卷一·简1</a> <a href="index.html#s2-5-1">卷二·简1</a> <a href="index.html#s3-5-1">卷三·简1</a></p></article><section class="quiz" id="quiz"><h2>A 级闭卷验收：七种题型各过一遍</h2><p class="reason">先口答，再展开。填空写不出方法名、判断说不出理由，就回上面对应的知识组。</p><details><summary>填空　把一行拆成多个词用什么？算子单设并行度用什么？</summary><p>flatMap；setParallelism。一个控制输出记录数，一个控制执行实例数。</p></details><details><summary>单选　两份订单汇合、订单与规则共同处理，依次选 union 还是 connect？</summary><p>union、connect。判断依据是是否同型合并，以及后续是否要按来源分别处理。</p></details><details><summary>判断　两个商户落在同一个子任务，就会共用同一个键控余额。</summary><p>错。子任务是物理实例，键控余额按商户 key 逻辑隔离。</p></details><details><summary>名词　用一句话解释定时器，再说一个用途。</summary><p>在键控上下文为某个时间点注册回调，水位线或处理时钟到点后调用 onTimer，可读写该键的状态，用来做超时告警。</p></details><details><summary>简答　说出三种窗口的分界依据，并各举一例。</summary><p>滚动按固定区间切分，例如每分钟计数；滑动按长度和步长切分，例如每分钟看最近 5 分钟金额；会话按空闲间隔划分，例如一次连续访问。</p></details><details><summary>程序　事件时间窗 [10:00,10:01)，水位线 10:01:05 才来一条 10:00:40 的日志。宽限 10 秒与宽限 0 有何区别？</summary><p>宽限 10 秒时原窗仍保留，默认触发器可补算；宽限 0 时原窗已清理，有 sideOutputLateData 就转侧流。</p></details><details><summary>综合　同一小时内同一商户有 12 万和 3 万两笔，均落在目标窗口；单笔超过 10 万要告警。总额与告警各是多少？</summary><p>总额 15 万，告警 1 条。两笔都进主流，12 万那笔另发侧流。</p></details></section><section class="tier" id="b"><div class="k">第二轮　/　B 级</div><h2>程序参数、快照边界、三道综合题</h2><p class="reason">这些细节在指定题里有分。先用 A 级概念说出理由，再用这里的时间、方法名和业务字段把答案写完整。</p></section><article><h3>程序分析每套 4 分：两问分别答什么？</h3><table><thead><tr><th>原题</th><th>读代码时抓两个点</th></tr></thead><tbody><tr><th>卷一 · 订单</th><td>① getCreateTime 取<b>事件时间</b>，5 秒是乱序界；水位线大致比已见最大事件时间晚 5 秒。② 每分钟算最近 5 分钟：<code>.window(SlidingEventTimeWindows.of(Time.minutes(5), Time.minutes(1)))</code>。</td></tr><tr><th>卷二 · 日志</th><td>① <code>sideOutputLateData(lateTag)</code> 收窗口已清理的超限日志；宽限内可补算。② 删去 <code>allowedLateness</code> 后默认宽限 0，首算后清理，之后到达且所属窗口已清理的数据进 lateTag。</td></tr><tr><th>卷三 · 快照</th><td>① 60000 是目标启动周期 60 秒；30000 是上次<b>完成</b>到下次开始至少休息 30 秒。若第 0 秒开始、第 50 秒完成，最早第 80 秒再开始。② <code>setCheckpointStorage</code> 指定 HDFS 的持久化路径，恢复最近成功快照的元数据、状态及对应源位点。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-6-2">卷一·程2</a> <a href="index.html#s2-6-1">卷二·程1</a> <a href="index.html#s3-6-1">卷三·程1</a> <a href="index.html#s3-6-2">卷三·程2</a></p></article><article><h3>两个时间窗口，画一遍就能判</h3><figure><figcaption><b>看图区分长度和步长</b></figcaption><div class="wplot"><div>[0, 4) 分钟</div><div>[2, 6) 分钟</div></div><p>长度 4、步长 2。第 3 分钟的订单落入两个窗口，各算一次。</p></figure><figure><figcaption><b>同一条 10:00:40 的日志，什么时候还能计入？</b></figcaption><p>所属窗 [10:00, 10:01)，允许迟到 10 秒。下面比较的是日志到达时的<b>水位线</b>。</p>
+</style><style id="workshop-styles">
+/* Interactive learning workspace; all diagrams and controls work offline. */
+:root{--lab-ink:#183e3a;--lab-muted:#50665e;--lab-rule:#cbd7ca;--lab-light:#faf9f3;--lab-green:#226858;--lab-wood:#ae7137;--lab-night:#183a3b;--lab-mint:#c8edb4;--lab-gold:#ffd99b;--bar-height:65px}
+html{scroll-padding-top:calc(var(--bar-height) + 12px)}
+[hidden]{display:none!important}
+.study-bar,.studio,.review-intro{font-family:"DM Sans","Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:var(--lab-ink)}
+.study-bar *:focus-visible,.studio *:focus-visible,.review-intro a:focus-visible{outline:3px solid #b07124;outline-offset:3px}
+.study-bar{position:sticky;top:0;z-index:20;background:#faf9f3f7;border-bottom:1px solid #c5d2c6;backdrop-filter:blur(10px)}
+.bar-inner{max-width:1400px;min-height:var(--bar-height);padding:7px clamp(16px,3.6vw,54px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand-wrap,.study-brand,.mode-nav,.drawer-button{display:flex;align-items:center}
+.brand-wrap{gap:22px}.study-brand{gap:9px;color:var(--lab-ink);text-decoration:none;white-space:nowrap}
+.study-brand strong{font:800 25px/1.1 "DM Sans",Arial,sans-serif;letter-spacing:-1.5px}
+.study-brand>span{font-size:14px;font-weight:650;border-left:1px solid #bac9b9;padding-left:11px}
+.stream-mark{position:relative;display:block;width:32px;height:29px}
+.stream-mark b{position:absolute;left:1px;height:6px;border-radius:4px 1px 4px 1px;background:#226858;transform:skew(-22deg);width:24px}
+.stream-mark b:nth-child(1){top:3px;left:7px}.stream-mark b:nth-child(2){top:11px;left:2px;background:#599a79}.stream-mark b:nth-child(3){top:19px;width:15px;left:0;background:#c58643}
+.studio button,.study-bar button,.review-intro button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.studio button:disabled{cursor:default}
+.drawer-button{border:1px solid #bccbbd;border-radius:6px;color:#36574d;background:#fffef8;padding:6px 10px;gap:8px;font-size:13px!important;white-space:nowrap}
+.menu-lines{width:13px;height:9px;border-block:1.5px solid currentColor;position:relative}.menu-lines:before{content:"";position:absolute;inset:2.3px 0 auto;border-top:1.5px solid currentColor}
+.mode-nav{gap:5px}.mode-nav a{color:#50675e;padding:6px 12px;text-decoration:none;font-weight:650;font-size:14px;white-space:nowrap;border-radius:6px}.mode-nav a[aria-current=page]{background:#dcead9;color:#184c40}.mode-nav a:hover,.drawer-button:hover{background:#e8eee3}
+.study-skip{position:fixed;left:-100vw;top:5px;background:white;padding:5px;z-index:50}.study-skip:focus-visible{left:5px}
+.studio{background:linear-gradient(90deg,#f6f5ed,#f9f8f2 55%,#f6f6ee);min-height:90vh}
+.studio-layout{max-width:1400px;margin:auto;display:grid;grid-template-columns:218px minmax(0,1fr);gap:clamp(27px,4vw,64px);padding:0 clamp(16px,3.6vw,54px)}
+.studio.folded .studio-layout{grid-template-columns:minmax(0,1fr)}
+.lesson-menu{position:sticky;top:calc(var(--bar-height) + 14px);max-height:calc(100vh - var(--bar-height) - 30px);overflow:auto;align-self:start;padding:16px 5px 20px 0;scrollbar-width:thin}
+.menu-head{display:flex;justify-content:space-between;align-items:center;font-size:16px;margin-bottom:18px}
+#close-menu{display:none}.menu-shade{display:none}
+.menu-group{margin:15px 0 7px;color:#52705f;font-size:12px;font-weight:700;letter-spacing:.04em;display:flex;align-items:center;gap:9px}
+.menu-group i{width:18px;height:4px;display:inline-block;background:#4f8674;border-radius:2px}.menu-group.grade-b i{background:#c49552}.menu-group.grade-c i{background:#858da4}
+.lesson-menu a{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:6px;border-left:3px solid transparent;color:#3a544a;text-decoration:none;line-height:1.42;font-size:14px;margin-bottom:2px}
+.lesson-menu a:hover{background:#e9eee3}.lesson-menu a[aria-current=page]{background:#dfebda;border-left-color:#337764;color:#1c503e;font-weight:750}
+.lesson-menu a .num{color:#526b61;font:650 11px/1.5 "IBM Plex Mono",Consolas,monospace;width:23px;flex:none}
+.answered-mark{margin-left:auto;font-size:12px;color:#247049}.attempt-stat{font-size:12px;color:#476855;border-top:1px solid var(--lab-rule);padding:10px}
+main.studio-main{width:100%;max-width:1020px;min-width:0;padding:28px 0 44px;margin:0 auto;overflow-wrap:anywhere}
+.lesson-heading{padding:0 0 14px}.lesson-context{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#586d60}
+.lesson-context a{margin-left:auto;font-size:13px;text-decoration:none}.lesson-context a:hover{text-decoration:underline}
+.grade-tag{font:750 12px/1.4 "IBM Plex Mono",Consolas,monospace;background:#dfeadb;color:#245943;padding:3px 8px;border-radius:5px}
+.lesson-heading h1{font-size:clamp(28px,3.2vw,46px);letter-spacing:-.045em;line-height:1.22;margin:10px 0;color:#193d37}
+.lesson-heading p{color:#4c6358;max-width:84ch;line-height:1.68;font-size:15px}
+.demo-nav{display:flex;flex-wrap:wrap;gap:3px;border-bottom:1px solid var(--lab-rule);margin:1px 0 16px}
+.demo-nav a,.demo-nav>span{display:block;padding:8px 13px;color:#4d6659;text-decoration:none;line-height:1.45;font-size:14px;font-weight:650;border-bottom:3px solid transparent;margin-bottom:-1px}
+.demo-nav a[aria-current=page],.demo-nav>span{color:#1d5d47;border-color:#2b7457}.demo-nav a:hover{background:#e9eee4}
+.bench{background:#fffcf6;border:1px solid #b9cabb;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px #173e2d09}
+.bench-caption{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:15px 20px 6px}
+.bench-caption>div{display:flex;align-items:center;gap:9px}.studio h2{font-size:21px;line-height:1.4;margin:0;letter-spacing:-.02em}
+.bench-caption h2{font-size:18px}.bench-symbol{width:14px;height:14px;display:inline-block;border:2px solid #38735d;border-radius:3px;box-shadow:inset 0 0 0 2px #fffcf6;background:#b3cfad;transform:rotate(-7deg);flex:none}
+.cover-btn,.minor,.reset-scene,.step-back{border:1px solid var(--lab-rule);border-radius:6px;color:#345449;background:#fffdf7;padding:5px 9px;font-size:13px!important}
+.cover-btn,.reset-scene{white-space:nowrap}.cover-btn[aria-pressed=true]{background:#f6e6c8;border-color:#b58b54}
+.settings{padding:9px 20px 14px;display:flex;gap:12px 20px;flex-wrap:wrap;align-items:flex-end}.settings:empty{display:none}
+.setting{border:0;padding:0;margin:0;min-width:0}.setting legend,.setting label{font-weight:600;font-size:12px;color:#53675c;display:block;padding:0;margin-bottom:5px}
+.choices{display:flex;gap:4px;flex-wrap:wrap}.choices button{border:1px solid #c2cfc0;background:#fbfcf6;color:#345349;font-size:13px;padding:5px 10px;border-radius:5px;min-height:32px}
+.choices button[aria-pressed=true]{color:white;background:#255c4c;border-color:#255c4c}.choices button:hover:not([aria-pressed=true]),.cover-btn:hover,.minor:hover,.step-back:hover:enabled,.reset-scene:hover:enabled{background:#eaf0e4}
+.text-setting input{width:min(14em,100%);height:32px;font:500 14px/1.4 Consolas,"Microsoft YaHei",monospace;color:#223f35;background:#fff;border:1px solid #b6c5b4;border-radius:5px;padding:3px 9px}
+.text-setting .minor{margin-left:4px;min-height:32px}
+.slider-setting{min-width:min(200px,100%)}.slider-setting input{width:100%;margin:1px 0;height:26px;accent-color:#35775d;cursor:pointer}
+.slider-setting output{font-family:Consolas,monospace;color:#245e4a;font-weight:800}
+.board,.covered-board{background-color:var(--lab-night);background-image:radial-gradient(#86a69d35 .85px,transparent .85px);background-size:13px 13px;color:#edf6e9;padding:clamp(17px,2.6vw,32px);min-height:155px;font-size:14px;line-height:1.52}
+.board .station-label,.covered-board .prediction-label{font-size:12px;font-weight:650;letter-spacing:.025em;color:#c2d6c8}.board-key{margin-top:16px;color:#c3d7c7;font-size:12px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.board-key i{width:9px;height:9px;border:1.5px solid #c7e7af;border-radius:2px}.board-key span{margin-left:auto}.pipe-line{display:grid;grid-template-columns:minmax(80px,1fr) auto minmax(110px,.9fr) auto minmax(95px,1.25fr);gap:12px;align-items:center}
+.pipe-value{margin-top:8px;min-height:42px;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.packet,.array-packet,.record{font:500 clamp(12px,1.1vw,15px)/1.55 "IBM Plex Mono",Consolas,"Microsoft YaHei",monospace;display:inline-block;padding:4px 9px;border-radius:5px;color:#e7f1e6;border:1px solid #73978b;background:#244849;vertical-align:middle;overflow-wrap:anywhere;max-width:100%}
+.packet{margin:2px 3px 2px 0}.packet.input-packet{color:#ffdfaf;border-color:#c89f66;background:#3f4639}
+.packet.mint,.array-packet{color:#173b2c;background:var(--lab-mint);border-color:#c5dfa9}.packet.gold{color:#3c3424;background:#f3d397;border-color:#dbbc82}.packet.warn{background:#f3c9b6;color:#462d23;border-color:#e5a78e}
+.array-packet{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;flex-wrap:wrap}.array-packet span{font-size:18px;color:#4c7154}.array-packet b{font-weight:650}.array-packet i{font-style:normal}
+.pipe-arrow{color:#bad3be;font:500 24px/1 Consolas}.op-node{border:1px solid #769989;box-shadow:inset 0 -3px 0 #4f8172;border-radius:8px;padding:9px 10px;text-align:center;background:#264d49;min-height:79px;display:grid;align-content:center;gap:2px}
+.op-node strong{font:700 clamp(19px,2vw,29px)/1.2 "IBM Plex Mono",Consolas,monospace;color:#fff6de}.op-node small{font-size:12px;color:#d3e1d2}
+.no-packets{color:#bbcdc2;font-size:13px;display:inline-block;padding:5px 0}.stations{display:flex;gap:9px;align-items:stretch;margin:10px 0}.stations:first-child{margin-top:0}.station{flex:1;min-width:0;padding:11px 13px;background:#234846df;border:1px solid #597d72;border-radius:7px}
+.station.selected{background:#315747;border-color:#acc99d}.station.accent{border-color:#d1a06d}.station-body{margin-top:6px}
+.digit{font:750 clamp(24px,3vw,38px)/1.1 "DM Sans",Consolas,sans-serif;color:#e4f4cb}.digit-unit,.stat-sub{font-size:12px;color:#ceded1}.digit-unit{margin-left:4px}.stat-sub{display:block;margin-top:5px}
+.sequence,.drawing-row{display:flex;align-items:center;gap:12px;padding:7px 0}.sequence>div,.drawing-row>div{min-width:0;display:flex;align-items:center;gap:4px;flex-wrap:wrap}.sequence{margin-bottom:6px}
+.row-name{font-size:12px;font-weight:650;color:#bed2c4;flex:0 0 auto}.record{background:#244748;border-style:dashed;color:#cbdbce;padding:4px 7px}.record.seen{background:#426255;border-color:#87aa93;border-style:solid;color:white}.record.latest{color:#182e27;background:#e5d09c;border-color:#f1d79b}
+.tiny-link,.flow-tick{color:#a3bdad}.tiny-link{height:1px;width:8px;background:#789989}.diagram-rows .drawing-row+.drawing-row{border-top:1px solid #86aa962e}
+.diagram-title{color:#cde0d2;font-weight:600;font-size:13px;margin-bottom:12px}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:12px 0}.phases div{border-top:3px solid #75958b;background:#254947;padding:7px 9px}.phases span,.phases b{display:block}.phases span{font-size:12px;color:#bccfc2}.phases b{font-size:14px}.phases .active{background:#cee7b7;border-color:#e0c780;color:#203d2d}.phases .active span{color:#385840}
+.axis-ticks{display:flex;justify-content:space-between;color:#bdd3c4;font:12px/1.6 Consolas,monospace}.time-lane{position:relative;height:27px;background:repeating-linear-gradient(90deg,#7a9a823f 0 1px,transparent 1px 16.6667%);margin:3px 0}.time-span{position:absolute;height:23px;top:2px;border:1px solid #759789;background:#325651;border-radius:4px;text-align:center;font:13px/21px Consolas,monospace;color:#d1e5d4}.time-span.hit{background:#c5e2b6;border-color:#d3ecbd;color:#163b2a}.event-pin{height:100%;border-left:2px solid #ffad85;position:absolute;top:0}.clock-track{margin:10px 0 16px}.clock-track>div:first-child{display:flex;justify-content:space-between;font-size:13px;color:#d1e4d5}.clock-track span{font-family:Consolas,"Microsoft YaHei",monospace}.metric-axis,.sched-track{height:11px;background:#3a5a53;border-radius:3px;position:relative;margin-top:5px}.meter-fill{height:100%;background:#a4cca3;border-radius:3px}.metric-axis i{height:19px;border-left:2px solid #f7c580;position:absolute;top:-4px}
+.buffer-boxes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;max-width:180px}.buffer-boxes span{border:1px dashed #92aa99;border-radius:3px;text-align:center;line-height:1.55;color:#b0c5b8}.buffer-boxes .occupied{background:#eccd98;color:#48402b;border-style:solid}
+.table-area{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:start;margin-top:14px}.table-area .station-label{margin-bottom:6px}
+.inspector-table table{color:#e4f1df;width:100%;margin:0;font-size:14px}.inspector-table th,.inspector-table td{color:#e4f1df;background:#254847;border-color:#4b6d60;padding:5px 9px}.inspector-table th{background:#365a4f;font-size:12px}
+.sched-row{display:grid;grid-template-columns:6em 1fr 5em;gap:8px;align-items:center;margin:12px 0;font-size:13px}.sched-row output{color:#dceacb;text-align:right;font-family:Consolas,"Microsoft YaHei",monospace}.sched-track{margin:0}.sched-track span{position:absolute;height:100%;border-radius:3px}.scheduled{background:#a1cbaa}.waiting{background:#edc887}.planned{background:#9cadca}
+.covered-board{display:grid;align-content:center;justify-items:start;gap:9px}.covered-board p{max-width:66ch;font-size:16px;margin:0}.covered-board button,.step-next{color:#193c2d;background:#cae4aa;border:1px solid #a3c390;border-radius:6px;padding:6px 12px;font-weight:700!important}
+.playbar{display:flex;justify-content:space-between;align-items:center;padding:8px 18px;gap:9px;background:#e9eee2;border-bottom:1px solid #cad8c7}.play-steps{display:flex;align-items:center;gap:8px}.step-back{min-width:34px}.step-back:disabled,.step-next:disabled,.reset-scene:disabled{opacity:.51}.step-next{background:#225f4d;border-color:#225f4d;color:#fff;font-size:13px!important}.step-next:hover:enabled{background:#194e40}
+#step-index{font:600 12px/1.45 "IBM Plex Mono",Consolas,"Microsoft YaHei",monospace;color:#4d6859}.reset-scene{margin-left:auto;background:transparent;font-size:12px!important}
+.observed{padding:13px 20px 11px;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:12px}.observed strong{font-size:13px;color:#704d1c;white-space:nowrap;background:#f8e8c6;border-radius:4px;padding:2px 6px}.observed p{font-size:15px;color:#243e34;line-height:1.72}
+.code-details{border-top:1px solid #d8dfd3;margin:0 20px;padding:8px 0;color:#496455;font-size:13px}.code-details summary,.why-list summary,.understand summary,.oral summary{cursor:pointer}.code-details pre{margin:8px 0;padding:12px;background:#edf0e6;color:#1c4536;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Consolas,"Microsoft YaHei",monospace}.code-details code{font:inherit;color:inherit}
+.understand{margin-top:24px}.understand h2{margin-bottom:9px}.understand details{border-top:1px solid var(--lab-rule);padding:11px 0}.understand details:last-child{border-bottom:1px solid var(--lab-rule)}.understand summary,.oral summary{font-size:15px;font-weight:650;color:#305546}.understand details p,.oral p{color:#41584b;font-size:15px;margin:7px 0 0;max-width:88ch}
+.mnemonic{margin:15px 0 21px;padding:13px 16px;display:flex;gap:12px;align-items:baseline;background:#f5ead1;border:1px solid #ddcba4;border-radius:7px}.mnemonic i{display:block;flex:none;width:8px;height:8px;transform:rotate(45deg);background:#aa7e37}.mnemonic strong{font-size:12px;color:#74551f}.mnemonic p{color:#493e28;font-size:15px;font-weight:600;margin:1px 0 0}
+.transfer{background:#fffef8;border:1px solid var(--lab-rule);border-radius:10px;padding:17px 20px}.transfer-head{display:flex;align-items:center;gap:9px}.prompt-icon{font:700 16px/24px Georgia,serif;background:#dce9d6;color:#28563e;border-radius:50%;width:24px;text-align:center}
+.quiz-prompt{font-size:16px;font-weight:600;margin:12px 0 8px}.answer-options{display:grid;gap:6px}.answer-options button{text-align:left;border:1px solid #cdd8ca;border-radius:6px;background:#fffef8;color:#2d4839;padding:8px 11px;display:flex;align-items:baseline;gap:9px;font-size:14px}.answer-options button:hover{background:#f0f4e8}.answer-options button>span{font:700 13px/1.5 Consolas,monospace}.answer-options .correct-choice{background:#e4f1dc;border-color:#7fad81}.answer-options .wrong-choice{background:#fbebdf;border-color:#c59676}.answer-feedback{margin:10px 0;color:#2f5741;padding:8px 10px;background:#eaf3e5;border-radius:5px;font-size:14px}.answer-feedback.retry{background:#f8edde;color:#694e31}
+.oral{margin-top:13px;padding-top:10px;border-top:1px solid #dbe1d4}.question-refs{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:16px 0;font-size:13px}.question-refs strong{color:#496755}.question-refs span{display:flex;flex-wrap:wrap;gap:6px 12px}
+.lesson-paging{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--lab-rule);padding-top:15px}.lesson-paging a{font-size:14px;font-weight:650}.lesson-paging #next-lesson{margin-left:auto}
+.review-intro{color:#fff}.review-intro a{display:inline-block;color:#f0d59f;margin:8px 0;text-underline-offset:4px}.trace-link{display:inline-block;margin:8px 0 4px;font-size:14px;font-weight:650}.reason-toggle{margin-top:5px;font-size:14px}.reason-toggle summary{width:fit-content;cursor:pointer;color:#31674f;font-weight:650}.reason-toggle p{padding:5px 8px;border-left:2px solid #c79c5c;background:#f6f2e7}.study-bar button:active,.studio button:not(:disabled):active{transform:translateY(1px)}
+@keyframes reveal-result{from{opacity:.6;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}.board.stepped .latest,.board.stepped .output-unit .packet,.board.stepped .output-unit .array-packet,.board.stepped .digit,.board.stepped .phases .active{animation:reveal-result .22s ease-out}
+@media(min-width:1300px){.studio-layout{gap:64px}.lesson-menu a{padding-block:9px}}
+@media(max-width:960px){.studio-layout{grid-template-columns:177px minmax(0,1fr);gap:21px}.studio-layout,.bar-inner{padding-inline:17px}.pipe-line{gap:7px}.station{padding:9px}.board{padding:18px}}
+@media(max-width:760px){
+  :root{--bar-height:54px}.bar-inner{gap:5px;padding:5px 12px}.brand-wrap{gap:8px}.study-brand{gap:4px}.study-brand strong{font-size:22px}.study-brand>span{display:none}.stream-mark{width:26px;transform:scale(.83);transform-origin:left center;margin-right:-4px}
+  .drawer-button{padding:5px 7px;gap:4px}.mode-nav{gap:0}.mode-nav a{font-size:12px;padding:6px}.wide-word{display:none}
+  .studio-layout,.studio.folded .studio-layout{display:block;padding:0 12px}.studio-main{max-width:680px!important}.lesson-menu{position:fixed;top:var(--bar-height);bottom:0;left:0;z-index:19;background:#faf9f2;max-height:calc(100dvh - var(--bar-height));width:min(80vw,310px);padding:16px 18px;box-shadow:5px 0 25px #16382a22}
+  .menu-shade:not([hidden]){display:block;position:fixed;z-index:18;inset:var(--bar-height) 0 0;border:0;background:#173c3290;border-radius:0}.menu-head{margin-bottom:4px}#close-menu{display:block;font-size:22px;border:0;height:34px;width:34px;color:#274c3c;background:#e7eee1;border-radius:4px}
+  main.studio-main{padding:19px 0 30px}.lesson-heading{padding-bottom:8px}.lesson-heading h1{font-size:clamp(27px,6.8vw,38px)}.lesson-heading p{font-size:14px}.lesson-context,.lesson-context a{font-size:12px}
+  .demo-nav{margin-bottom:10px}.demo-nav a,.demo-nav>span{padding:7px 9px;font-size:13px}.bench-caption{padding:12px 12px 5px;gap:6px}.bench-caption h2{font-size:16px}.bench-caption>div{gap:6px}.cover-btn{font-size:12px!important;padding:4px 6px}
+  .settings{padding:8px 12px 10px;gap:9px 12px}.board,.covered-board{padding:15px 12px;min-height:115px}.station-label,.row-name,.diagram-title,.board-key{font-size:12px}
+  .pipe-line{grid-template-columns:minmax(0,1fr) 12px minmax(0,.97fr) 12px minmax(0,1.13fr);gap:3px}.pipe-arrow{font-size:16px}.op-node{min-height:70px;padding:5px 3px}.op-node strong{font-size:19px}.pipe-unit .station-label{font-size:11px}.pipe-value{min-height:36px;margin-top:4px}.array-packet{gap:2px;padding:3px 5px}.packet{padding:3px 5px}.board-key{margin-top:8px;gap:3px}.board-key span{margin-left:0}
+  .station{padding:7px}.stations{gap:5px}.station .station-label{font-size:11px}.digit{font-size:24px}.buffer-boxes{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+  .observed{display:block;padding:10px 12px}.observed p{margin-top:5px;font-size:14px}.playbar{padding:7px 10px}.play-steps{gap:5px}.code-details{margin:0 12px}.slider-setting{min-width:min(150px,100%)}.text-setting input{width:10em}
+  .table-area{gap:9px}.phases div{padding:6px}.phases b{font-size:12px}.diagram-rows,.sequence,.drawing-row{gap:6px}.sequence,.drawing-row{flex-wrap:wrap}.sched-row{grid-template-columns:5em 1fr 4em}.transfer{padding:14px}.studio h2{font-size:19px}.bench-caption h2{font-size:16px}.mnemonic{padding:11px 12px}.understand{margin-top:19px}
+}
+@media(max-width:365px){.mode-nav a{padding:4px}.brand-wrap{gap:4px}.bar-inner{padding-inline:8px}.studio-layout{padding-inline:8px}.settings{padding-inline:8px}.bench-caption{padding-inline:8px}}
+@media print{.study-bar,.study-skip,.lesson-menu,.menu-shade,.demo-nav,.playbar,.cover-btn,.settings,.answer-options,.lesson-paging,.review-intro,.trace-link{display:none!important}.studio-layout{display:block!important}.studio-main{padding:0!important}.bench,.transfer{break-inside:auto}.board{print-color-adjust:exact;-webkit-print-color-adjust:exact}.lesson-context a{display:none}}
+@media(prefers-reduced-motion:reduce){.studio *,.study-bar *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.text-setting{display:grid;grid-template-columns:minmax(65px,170px) max-content;align-items:center;gap:0 5px}
+.text-setting label{grid-column:1/-1}.text-setting input{width:100%}.text-setting .minor{margin-left:0}
+#bench-tools{display:flex;gap:5px;align-items:center;flex:none}
+#bench-tools #reset-scene{margin:0;width:29px;min-height:28px;padding:2px;font-size:17px!important;line-height:1}
+#bench-tools #reset-scene:disabled{opacity:.45}
+@media(max-width:760px){.text-setting{grid-template-columns:minmax(65px,138px) max-content}}
+
+.code-note{margin:8px 0 4px;color:#53695e;font-size:12px}
+</style>
+</head><body>
+<noscript><style>.review-intro,.trace-link{display:none}</style></noscript>
+<a class="study-skip" href="#workspace-title" hidden id="study-skip">跳至当前课程</a>
+<div class="study-bar" id="study-bar" role="banner" hidden>
+  <div class="bar-inner">
+    <div class="brand-wrap">
+      <a class="study-brand" href="#learn-operators" aria-label="Flink 复习手册，打开第一课"><i class="stream-mark" aria-hidden="true"><b></b><b></b><b></b></i><strong>Flink</strong><span>复习手册</span></a>
+      <button class="drawer-button" id="drawer-button" type="button" aria-controls="lesson-menu" aria-expanded="false"><i class="menu-lines" aria-hidden="true"></i><span>目录</span></button>
+    </div>
+    <nav class="mode-nav" aria-label="阅读模式">
+      <a id="mode-learn" href="#learn-operators">交互课堂</a>
+      <a id="mode-review" href="#review">分级速记</a>
+      <a class="question-link" href="index.html">原题<span class="wide-word">详解</span> ↗</a>
+    </nav>
+  </div>
+</div>
+<div id="studio" class="studio" hidden>
+  <button id="menu-shade" class="menu-shade" tabindex="-1" type="button" aria-label="关闭学习目录" hidden></button>
+  <div class="studio-layout">
+    <aside id="lesson-menu" class="lesson-menu" aria-label="学习目录">
+      <div class="menu-head"><strong>学习目录</strong><button id="close-menu" type="button" aria-label="关闭学习目录">×</button></div>
+      <nav id="lesson-links" aria-label="按考点切换课程"></nav>
+      <p class="attempt-stat" id="attempt-stat" hidden></p>
+    </aside>
+    <main class="studio-main" id="workspace">
+      <div class="lesson-heading">
+        <div class="lesson-context"><span class="grade-tag" id="lesson-grade"></span><span id="lesson-context"></span><a id="ref-summary" href="#a">本课速记 ↗</a></div>
+        <h1 id="workspace-title" tabindex="-1"></h1>
+        <p id="lesson-intro"></p>
+      </div>
+      <nav class="demo-nav" aria-label="本课实验" id="scenario-links"></nav>
+      <section class="bench" aria-labelledby="bench-title">
+        <div class="bench-caption"><div><i class="bench-symbol" aria-hidden="true"></i><h2 id="bench-title"></h2></div><div id="bench-tools"><button class="cover-btn" type="button" id="cover-result" aria-pressed="false">先猜再看</button></div></div>
+        <div id="settings" class="settings"></div>
+        <div class="board" id="board"></div>
+        <div class="covered-board" id="covered-board" hidden><span class="prediction-label">先做预测</span><p id="predict-question"></p><button type="button" id="uncover">揭晓结果 →</button></div>
+        <div class="playbar" id="playbar">
+          <div class="play-steps" id="play-steps" hidden>
+            <button id="step-back" type="button" class="step-back" aria-label="回到上一步">←</button>
+            <span id="step-index"></span><button id="step-next" type="button" class="step-next">下一步 →</button>
+          </div>
+          <button id="reset-scene" type="button" title="重置本实验" aria-label="重置本实验" class="reset-scene">↺　重置本实验</button>
+        </div>
+        <div class="observed" id="observed"><strong>为什么会这样</strong><p id="observed-text" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="code-details" id="code-details"><summary>对照写法与参数</summary><p class="code-note">按原卷节选关键方法。含中文步骤的片段用于说明执行顺序。</p><pre><code id="lab-code"></code></pre></details>
+      </section>
+      <section class="understand" aria-labelledby="why-heading">
+        <h2 id="why-heading">把原因讲明白</h2>
+        <div id="why-list"></div>
+      </section>
+      <div class="mnemonic"><i aria-hidden="true"></i><div><strong>合上图这样记</strong><p id="lesson-memory"></p></div></div>
+      <section class="transfer" aria-labelledby="transfer-title">
+        <div class="transfer-head"><span class="prompt-icon" aria-hidden="true">?</span><h2 id="transfer-title">换道题，自己判断</h2></div>
+        <p class="quiz-prompt" id="practice-prompt"></p>
+        <div class="answer-options" id="answer-options"></div>
+        <p class="answer-feedback" id="answer-feedback" role="status" hidden></p>
+        <details class="oral" id="oral"><summary id="oral-prompt"></summary><p id="oral-answer"></p></details>
+      </section>
+      <nav class="question-refs" aria-label="回原卷验证"><strong>回原卷验证</strong><span id="question-refs"></span></nav>
+      <nav class="lesson-paging" aria-label="前后课导航"><a id="prev-lesson"></a><a id="next-lesson"></a></nav>
+    </main>
+  </div>
+</div>
+<div id="review-sheet">
+<header id="review"><div><small>大数据实时计算　/　三套期末复习卷</small><h1>Flink 考前速记</h1><p>先拿稳填空、选择和判断，再把同一组知识写成名词解释、简答和代码答案。</p><div class="review-intro"><a href="#learn-operators">从数据流动图开始，进入交互课堂 →</a></div></div></header><main><nav aria-label="复习顺序" class="route"><a href="#a"><b>A　整卷核心</b><small>会填、会判、能复述</small></a><a href="#b"><b>B　专项细节</b><small>读参数、套场景</small></a><a href="#c"><b>C　零散考点</b><small>考前核对名称</small></a></nav>
+<figure><figcaption><b>每套 60 分怎么分？</b></figcaption><div aria-hidden="true" class="score"><i></i><i></i><i></i><i></i></div><p class="legend"><b>客观题 33</b>（填空 8 ＋ 单选 16 ＋ 判断 9）　·　名词解释 6 ＋ 简答 5　·　程序 4　·　综合 12</p></figure><section class="tier" id="a"><div class="k">第一轮　/　A 级</div><h2>跨题型反复考的六组基础</h2><p class="reason">按三套原题排序：同一个知识点反复出现在客观题中，或还要用来解释、比较、读程序，就放进 A。B 补具体参数与应用步骤，C 收窄到少数独立记忆项。</p>
+<nav aria-label="A级考点" class="jumpbar"><a href="#a1">算子与合流</a><a href="#a2">时间与窗口</a><a href="#a3">状态与定时器</a><a href="#a4">快照与重启</a><a href="#a5">并行与背压</a><a href="#a6">流表与 SQL</a><a href="#explain">六个名词 / 三道简答</a></nav></section><details class="audit"><summary>A 级对应哪些客观题？三卷共 59 / 66 道，点开核对</summary><p>按每道原题的主要考点归一档，一道只算一次。下表数的是题目，不是分数或实考命中率。</p><table><thead><tr><th>A级主考点</th><th>填空</th><th>单选</th><th>判断</th></tr></thead><tbody><tr><th>卷一</th><td>8/8</td><td>7/8</td><td>5/6</td></tr><tr><th>卷二</th><td>8/8</td><td>8/8</td><td>6/6</td></tr><tr><th>卷三</th><td>6/8</td><td>7/8</td><td>4/6</td></tr></tbody></table><details><summary>卷一 · 查看对应题号</summary><p><b>A</b>　<a href="index.html#s1-1-1">卷一·填1</a>　<a href="index.html#s1-1-2">卷一·填2</a>　<a href="index.html#s1-1-3">卷一·填3</a>　<a href="index.html#s1-1-4">卷一·填4</a>　<a href="index.html#s1-1-5">卷一·填5</a>　<a href="index.html#s1-1-6">卷一·填6</a>　<a href="index.html#s1-1-7">卷一·填7</a>　<a href="index.html#s1-1-8">卷一·填8</a>　<a href="index.html#s1-2-1">卷一·选1</a>　<a href="index.html#s1-2-2">卷一·选2</a>　<a href="index.html#s1-2-3">卷一·选3</a>　<a href="index.html#s1-2-4">卷一·选4</a>　<a href="index.html#s1-2-6">卷一·选6</a>　<a href="index.html#s1-2-7">卷一·选7</a>　<a href="index.html#s1-2-8">卷一·选8</a>　<a href="index.html#s1-3-1">卷一·判1</a>　<a href="index.html#s1-3-3">卷一·判3</a>　<a href="index.html#s1-3-4">卷一·判4</a>　<a href="index.html#s1-3-5">卷一·判5</a>　<a href="index.html#s1-3-6">卷一·判6</a></p><p><b>B</b>　无</p><p><b>C</b>　<a href="index.html#s1-2-5">卷一·选5</a>　<a href="index.html#s1-3-2">卷一·判2</a></p></details><details><summary>卷二 · 查看对应题号</summary><p><b>A</b>　<a href="index.html#s2-1-1">卷二·填1</a>　<a href="index.html#s2-1-2">卷二·填2</a>　<a href="index.html#s2-1-3">卷二·填3</a>　<a href="index.html#s2-1-4">卷二·填4</a>　<a href="index.html#s2-1-5">卷二·填5</a>　<a href="index.html#s2-1-6">卷二·填6</a>　<a href="index.html#s2-1-7">卷二·填7</a>　<a href="index.html#s2-1-8">卷二·填8</a>　<a href="index.html#s2-2-1">卷二·选1</a>　<a href="index.html#s2-2-2">卷二·选2</a>　<a href="index.html#s2-2-3">卷二·选3</a>　<a href="index.html#s2-2-4">卷二·选4</a>　<a href="index.html#s2-2-5">卷二·选5</a>　<a href="index.html#s2-2-6">卷二·选6</a>　<a href="index.html#s2-2-7">卷二·选7</a>　<a href="index.html#s2-2-8">卷二·选8</a>　<a href="index.html#s2-3-1">卷二·判1</a>　<a href="index.html#s2-3-2">卷二·判2</a>　<a href="index.html#s2-3-3">卷二·判3</a>　<a href="index.html#s2-3-4">卷二·判4</a>　<a href="index.html#s2-3-5">卷二·判5</a>　<a href="index.html#s2-3-6">卷二·判6</a></p><p><b>B</b>　无</p><p><b>C</b>　无</p></details><details><summary>卷三 · 查看对应题号</summary><p><b>A</b>　<a href="index.html#s3-1-1">卷三·填1</a>　<a href="index.html#s3-1-3">卷三·填3</a>　<a href="index.html#s3-1-4">卷三·填4</a>　<a href="index.html#s3-1-6">卷三·填6</a>　<a href="index.html#s3-1-7">卷三·填7</a>　<a href="index.html#s3-1-8">卷三·填8</a>　<a href="index.html#s3-2-1">卷三·选1</a>　<a href="index.html#s3-2-2">卷三·选2</a>　<a href="index.html#s3-2-3">卷三·选3</a>　<a href="index.html#s3-2-4">卷三·选4</a>　<a href="index.html#s3-2-5">卷三·选5</a>　<a href="index.html#s3-2-6">卷三·选6</a>　<a href="index.html#s3-2-8">卷三·选8</a>　<a href="index.html#s3-3-1">卷三·判1</a>　<a href="index.html#s3-3-2">卷三·判2</a>　<a href="index.html#s3-3-3">卷三·判3</a>　<a href="index.html#s3-3-4">卷三·判4</a></p><p><b>B</b>　<a href="index.html#s3-1-2">卷三·填2</a>　<a href="index.html#s3-3-5">卷三·判5</a>　<a href="index.html#s3-3-6">卷三·判6</a></p><p><b>C</b>　<a href="index.html#s3-1-5">卷三·填5</a>　<a href="index.html#s3-2-7">卷三·选7</a></p></details></details><article id="a1"><div class="qtype">A1　整卷核心</div><h3>算子、合流与侧输出</h3><a class="trace-link" href="#learn-operators">用数据推演这个考点 →</a><p class="keyline">先数一条输入产生几条输出；再看多条流要合在一起，还是分别处理。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>转换 / 拆开 / 筛选</th><td><code>map</code>：1 → 1，可换类型；<code>flatMap</code>：1 → 0…N，collect 几次就发几条；<code>filter</code>：1 → 0 或 1，保留原记录。把一句话转成一个数组仍是 1 条记录。<details class="reason-toggle"><summary>为什么要数输出次数？</summary><p>一行被拆成两个词，map 可以把两个词一起装进一个数组发出，下游仍只调用一次。flatMap 可对两个词分别 collect，下游才会被调用两次；filter 只决定这整行要不要留下。</p></details></td></tr><tr><th>多地同类型日志合并</th><td><code>union</code>：两条或更多同类型流 → 普通 DataStream，统一处理。跨输入不保证全局时间顺序。<details class="reason-toggle"><summary>为什么要同型？</summary><p>union 的下游用同一个处理入口读所有元素。如果入口需要 Log，左右两路都发 Log 才能共用这段逻辑。两路记录如何交错取决于运行时抵达顺序。</p></details></td></tr><tr><th>订单流连接规则流</th><td><code>connect</code>：两条流，类型可不同 → ConnectedStreams；CoProcessFunction 等函数分别处理两侧。<details class="reason-toggle"><summary>为什么可以异型？</summary><p>connect 给两个来源保留两个回调。一笔订单进订单入口，一条规则进规则入口；规则可以只更新状态，等下一笔订单再读取。无需把两种数据硬改成同一类型。</p></details></td></tr><tr><th>异常要单独输出</th><td><code>OutputTag</code> 定义 → <code>ctx.output(tag,x)</code> 发出 → <code>getSideOutput(tag)</code> 取回。可有多个标签，侧流类型可不同。是否也进主流，看有没有 <code>out.collect(x)</code>。<details class="reason-toggle"><summary>为什么同一条能走两路？</summary><p>ctx.output 和 out.collect 是两个独立发送动作。非法卡只输出审计后返回；大额交易仍属于有效交易，发给告警后还要让主流把金额加进去。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-1">卷一·填1</a> <a href="index.html#s1-2-2">卷一·选2</a> <a href="index.html#s1-3-1">卷一·判1</a> <a href="index.html#s1-4-1">卷一·名1</a> <a href="index.html#s1-5-1">卷一·简1</a> <a href="index.html#s2-7-3">卷二·综3</a></p></article><article id="a2"><div class="qtype">A2　整卷核心</div><h3>时间与窗口：归哪一窗，何时出结果</h3><a class="trace-link" href="#learn-windows">用数据推演这个考点 →</a><p class="keyline">时间戳定归属，水位线推首算，宽限管补算。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>业务发生时 / 机器处理时</th><td>事件时间取刷卡、下单、播放发生时刻。处理时间取执行算子的系统时间；网络积压可能让同一事件跨窗。<details class="reason-toggle"><summary>同一次刷卡为何可能跨窗？</summary><p>10:02:59 发生、10:03:02 才处理。以 3 分钟为一窗，用发生时刻归 [10:00,10:03)，用处理时钟则归下一窗。把一次传输延迟算进业务时刻会改变结果。</p></details></td></tr><tr><th>分配时间戳并生成水位线</th><td><code>assignTimestampsAndWatermarks</code>，可在源或中间流设置。水位线可周期发射，也可按事件生成；多路活跃输入通常取最小进度。<details class="reason-toggle"><summary>为什么慢输入会拖住窗口？</summary><p>A 的水位线到 10:05，B 只到 10:02。若合流处采用 10:05，B 后续的 10:03 记录可能过早被当成迟到。活跃输入通常取最小进度。</p></details></td></tr><tr><th>每隔一段 / 最近一段 / 连续活动</th><td><b>滚动</b>：固定、不重叠，每整分钟计数。<b>滑动</b>：长度＋步长，如每分钟看最近 5 分钟。<b>会话</b>：按空闲间隔 gap 切分，如一次浏览。<details class="reason-toggle"><summary>步长怎么影响同一条事件？</summary><p>长度 4、步长 2 时，第 3 分钟同时位于 [0,4) 和 [2,6)，两个窗口的统计都需要它。滚动窗口边界相接，左闭右开让它只进一窗；会话边界则由活动与空闲间隔产生。</p></details></td></tr><tr><th>已过窗尾，还有晚来的数据</th><td><code>allowedLateness</code> 保留窗口状态，默认事件时间触发器可补算。清理后配 <code>sideOutputLateData</code> 收超限数据；宽限默认 0。<details class="reason-toggle"><summary>为何首算后还能修改结果？</summary><p>发出首次结果与删除窗口状态是两个动作。宽限 10 秒把删除动作推后，所以原本计为 2 的窗口还能因晚到一条而输出修正值 3。一旦状态清理，窗口就没有原累加器可改。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-4">卷一·填4</a> <a href="index.html#s1-3-4">卷一·判4</a> <a href="index.html#s2-2-3">卷二·选3</a> <a href="index.html#s2-4-1">卷二·名1</a> <a href="index.html#s2-5-1">卷二·简1</a> <a href="index.html#s1-6-1">卷一·程1</a> <a href="index.html#s2-6-2">卷二·程2</a></p></article><article id="a3"><div class="qtype">A3　整卷核心</div><h3>状态、窗口函数与定时器</h3><a class="trace-link" href="#learn-state">用数据推演这个考点 →</a><p class="keyline">状态问“替谁记”，聚合问“记多少”，定时器问“看哪只钟”。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>键控状态 / 算子状态</th><td>依据是<b>作用范围</b>。Keyed State 在 keyBy 后按键隔离，一键一份；Operator State 按并行实例保存，也能参加快照。<details class="reason-toggle"><summary>同一台机器为什么不串账？</summary><p>ValueState 的访问带着当前 key。先后输入甲 2、乙 4、甲 9，第三笔读到甲的 2，写回 11；乙仍是 4。实例级总账若没有按商户拆分，则三笔会被加在一起。</p></details></td></tr><tr><th>逐条累计 / 全窗处理</th><td><code>AggregateFunction</code> 增量维护累加器；<code>ProcessWindowFunction</code> 单用可遍历全窗并读起止时间。联用时先聚合，再补窗口信息。<details class="reason-toggle"><summary>求平均为什么不必存原始明细？</summary><p>平均值所需信息是 sum 和 count。2、4、9 依次更新后只需保存 (15,3)，即可算出 5。若还要打印窗口起点，再让窗口函数读取上下文即可。</p></details></td></tr><tr><th>事件时间定时 / 处理时间定时</th><td>在键控上下文用 <code>timerService()</code> 注册。事件时间等水位线，处理时间等机器时钟；到期 <code>onTimer</code> 可读写当前 key 的状态并输出。<details class="reason-toggle"><summary>为什么真实时间过了，回调还没来？</summary><p>10:00:30 的事件时间定时器等待水位线。即使机器已到 10:00:34，只要水位线还在 10:00:25，事件时间回调便没有到期。处理时间定时器才看机器时钟。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-5">卷一·填5</a> <a href="index.html#s2-1-6">卷二·填6</a> <a href="index.html#s2-2-4">卷二·选4</a> <a href="index.html#s2-2-5">卷二·选5</a> <a href="index.html#s2-3-4">卷二·判4</a> <a href="index.html#s2-4-2">卷二·名2</a></p></article><article id="a4"><div class="qtype">A4　整卷核心</div><h3>快照、屏障、重启与仅一次</h3><a class="trace-link" href="#learn-recovery">用数据推演这个考点 →</a><p class="keyline">重启策略决定何时再试；检查点决定从哪续算。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>Checkpoint / Savepoint</th><td>共同点：都是一致状态快照。前者通常周期触发，故障从最近<b>成功完成</b>的一次恢复；后者通常手动触发、长期保留，适合升级、迁移、调整并行度。<details class="reason-toggle"><summary>两种快照为什么应用场景不同？</summary><p>突然故障时要自动找到最近成功边界，所以系统定期做 Checkpoint。主动升级时需要自己选好一个兼容的版本和文件路径，并控制其保留时间，所以通常手动做 Savepoint。</p></details></td></tr><tr><th>Barrier / Watermark</th><td>Barrier 带检查点编号，划分快照边界；Watermark 表示事件时间进度。对齐时先到屏障的通道暂缓消费屏障后的数据，其他通道继续处理。<details class="reason-toggle"><summary>为什么要暂缓先到屏障的那一路？</summary><p>假设 A 的顺序是 a1、#7、a2，B 的顺序是 b1、b2、#7。快照应含 a1、b1、b2 对状态的影响。在 B 追到 #7 前先缓住 A 的 a2，得到的才是同一编号边界。</p></details></td></tr><tr><th>固定间隔、最大重试次数</th><td><code>fixed-delay</code>（固定延迟重启）；还能按失败率重启或禁用重启。<details class="reason-toggle"><summary>固定延迟重试能恢复计数吗？</summary><p>重启策略只让程序按指定节奏重新运行。若旧进程的内存丢失，还得从快照读取计数，并把 Source 放回相应位点；否则只剩一个刚启动的空实例。</p></details></td></tr><tr><th>端到端 Exactly-Once</th><td>卷内标准组合：<b>Source 可重放＋一致性 Checkpoint＋Sink 两阶段提交</b>。重试后外部结果等效一次。满足业务条件的幂等写也能达到等效结果。<details class="reason-toggle"><summary>为何内部正确而外部可能多算？</summary><p>余额 30 时保存成功，随后 5 元已进普通数据库，再发生故障。恢复到 30 并重放，内部仍是 35，数据库却追加两次成为 40。事务提交或满足条件的幂等写要解决外部这个重复效果。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s3-1-3">卷三·填3</a> <a href="index.html#s3-2-8">卷三·选8</a> <a href="index.html#s3-3-4">卷三·判4</a> <a href="index.html#s3-4-2">卷三·名2</a> <a href="index.html#s3-5-1">卷三·简1</a> <a href="index.html#s1-7-4">卷一·综4</a></p></article><article id="a5"><div class="qtype">A5　整卷核心</div><h3>并行度、分区、Slot 与背压</h3><a class="trace-link" href="#learn-parallel">用数据推演这个考点 →</a><p class="keyline">并行度数副本，Slot 数资源；背压沿数据流反方向传。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>给谁设并行度</th><td>作业提交用 <code>-p</code>，环境可设默认值，指定算子用 <code>setParallelism</code>。扩缩容可从 Savepoint 以新并行度恢复。<details class="reason-toggle"><summary>单独设置算子并行度的作用范围？</summary><p>设置 map 的并行度为 4，就建立 4 个该算子的处理实例。后续未单设的算子仍按自身默认配置调度。每条记录去哪个实例，再由分区策略决定。</p></details></td></tr><tr><th>map / keyBy / rebalance / shuffle</th><td>上下游并行度相同并走 forward 时，map 可一对一传输。keyBy 按键分区，rebalance 轮询，shuffle 随机。<details class="reason-toggle"><summary>为什么按商户求和不能直接改成轮询？</summary><p>同一商户的三条记录若分给不同实例，各实例只见到部分历史。keyBy 把同键交给同一负责实例，才能直接维护一份键控余额。轮询适用于可独立分摊的工作。</p></details></td></tr><tr><th>TaskManager / Slot</th><td>TaskManager 是工作进程，Slot 是资源单元；同一作业、同一共享组的不同算子子任务可以共享 Slot。<details class="reason-toggle"><summary>为什么 8 个算子子任务可能只用 4 个槽？</summary><p>假设 Source(2)、Map(2)、Sink(4) 在同一共享组且资源充足，不同算子的子任务可装在同一槽中，所以理想需求由组内最大并行度 4 决定。Slot 共享和是否组链是两个问题。</p></details></td></tr><tr><th>上游发不动</th><td>下游消费慢 → 缓冲积压 → 上游受阻。背压本身不等于丢数据。提高并行度可能提升吞吐，也增加资源开销；若瓶颈在写库或热点 key，吞吐未必提高。<details class="reason-toggle"><summary>提高计算并行度为何可能无效？</summary><p>每秒送来 8 条、库只能写 3 条，差额每秒约 5 条。缓冲尚有空间时先排队，满后上游受阻。再加计算实例也增加不了写库上限，要顺着慢链路找到实际瓶颈。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-2">卷一·填2</a> <a href="index.html#s1-2-1">卷一·选1</a> <a href="index.html#s2-1-5">卷二·填5</a> <a href="index.html#s2-3-6">卷二·判6</a> <a href="index.html#s3-2-4">卷三·选4</a> <a href="index.html#s3-2-6">卷三·选6</a> <a href="index.html#s3-3-2">卷三·判2</a></p></article><article id="a6"><div class="qtype">A6　整卷核心</div><h3>动态表与 SQL</h3><a class="trace-link" href="#learn-sql">用数据推演这个考点 →</a><p class="keyline">连续到来的记录可以改变同一行的值。北京计数从 1 变 2，就是动态表的一次更新。</p><table><thead><tr><th>见到什么</th><th>要写什么／如何判断</th></tr></thead><tbody><tr><th>声明式查询 / 持续变化的结果</th><td>填 <b>Table API / SQL</b>、<b>动态表（Dynamic Table）</b>。既支持流也支持批；同一作业可以在流与表之间转换。<details class="reason-toggle"><summary>为什么输入三条，结果表可以只有两行？</summary><p>输入城市依次为北京、上海、北京。按城市 GROUP BY 后，结果表的一行代表一个城市。第三笔把北京从 1 次改成 2 次，仍只有北京、上海两行。</p></details></td></tr><tr><th>写入外部目标表</th><td><code>INSERT INTO 目标表 SELECT ...</code>。查询结果包含更新时，要用能表达更新的 changelog 或相应 Sink。<details class="reason-toggle"><summary>为什么写结果还要关心 Sink？</summary><p>SELECT 只描述要算的结果。若北京的总额从 20 更新到 50，目标系统还需要知道如何修改旧行。INSERT INTO 指定写到哪，目标表及其连接器必须能表达查询送来的变更。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-1-8">卷一·填8</a> <a href="index.html#s1-2-8">卷一·选8</a> <a href="index.html#s2-1-8">卷二·填8</a> <a href="index.html#s2-2-8">卷二·选8</a> <a href="index.html#s3-1-6">卷三·填6</a></p></article><article id="explain"><h3>名词解释 6 分：每个词答“是什么＋怎么工作＋用途”</h3><table><thead><tr><th>原卷</th><th>两个词，各 3 分</th></tr></thead><tbody><tr><th>卷一</th><td><b>侧输出流</b>：在处理函数中按 OutputTag 分流，getSideOutput 取回，用于告警或脏数据。<br/><b>事件驱动</b>：外部事件到达就触发处理并更新状态，如订单一到就累计金额。</td></tr><tr><th>卷二</th><td><b>窗口分配器</b>：按规则把元素分给一个或多个窗口，如 6 分钟长、3 分钟滑一次；触发器决定何时输出。<br/><b>定时器</b>：按键注册一个时间点，事件时间或处理时间到点后由 onTimer 回调，如设备超时告警。</td></tr><tr><th>卷三</th><td><b>检查点屏障</b>：Source 向流中注入带编号的标记，划分快照边界；对齐模式下等待各输入的同编号屏障。<br/><b>重启策略</b>：定义失败后是否、何时以及可尝试多少次重启，例如固定延迟重试，再从可用快照续算。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-4-2">卷一·名2</a> <a href="index.html#s2-4-2">卷二·名2</a> <a href="index.html#s3-4-1">卷三·名1</a></p></article><article><h3>简答 5 分：三套分别默写这三段</h3><table><thead><tr><th>原题</th><th>答题顺序</th></tr></thead><tbody><tr><th>卷一 · 双流</th><td>union：多条、同型、合成普通流，例如两地日志。connect：两条、可异型、保留两侧分别处理，例如订单＋规则。</td></tr><tr><th>卷二 · 窗口</th><td>滚动＝固定不重叠＋整分钟订单量；滑动＝长度和步长＋每分钟看最近 5 分钟成交额；会话＝空闲间隔＋一次连续浏览。三种都要举例。</td></tr><tr><th>卷三 · 检查点</th><td>协调器触发 → Source 记录位点并插入屏障 → 算子按一致边界快照 → 全部持久化确认才算成功 → 故障时取最近成功快照、恢复状态和源位点并重放。多输入对齐防止某一路提前算入屏障后的数据。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-5-1">卷一·简1</a> <a href="index.html#s2-5-1">卷二·简1</a> <a href="index.html#s3-5-1">卷三·简1</a></p></article><section class="quiz" id="quiz"><h2>A 级闭卷验收：七种题型各过一遍</h2><p class="reason">先口答，再展开。填空写不出方法名、判断说不出理由，就回上面对应的知识组。</p><details><summary>填空　把一行拆成多个词用什么？算子单设并行度用什么？</summary><p>flatMap；setParallelism。一个控制输出记录数，一个控制执行实例数。</p></details><details><summary>单选　两份订单汇合、订单与规则共同处理，依次选 union 还是 connect？</summary><p>union、connect。判断依据是是否同型合并，以及后续是否要按来源分别处理。</p></details><details><summary>判断　两个商户落在同一个子任务，就会共用同一个键控余额。</summary><p>错。子任务是物理实例，键控余额按商户 key 逻辑隔离。</p></details><details><summary>名词　用一句话解释定时器，再说一个用途。</summary><p>在键控上下文为某个时间点注册回调，水位线或处理时钟到点后调用 onTimer，可读写该键的状态，用来做超时告警。</p></details><details><summary>简答　说出三种窗口的分界依据，并各举一例。</summary><p>滚动按固定区间切分，例如每分钟计数；滑动按长度和步长切分，例如每分钟看最近 5 分钟金额；会话按空闲间隔划分，例如一次连续访问。</p></details><details><summary>程序　事件时间窗 [10:00,10:01)，水位线 10:01:05 才来一条 10:00:40 的日志。宽限 10 秒与宽限 0 有何区别？</summary><p>宽限 10 秒时原窗仍保留，默认触发器可补算；宽限 0 时原窗已清理，有 sideOutputLateData 就转侧流。</p></details><details><summary>综合　同一小时内同一商户有 12 万和 3 万两笔，均落在目标窗口；单笔超过 10 万要告警。总额与告警各是多少？</summary><p>总额 15 万，告警 1 条。两笔都进主流，12 万那笔另发侧流。</p></details></section><section class="tier" id="b"><div class="k">第二轮　/　B 级</div><h2>程序参数、快照边界、三道综合题</h2><p class="reason">这些细节在指定题里有分。先用 A 级概念说出理由，再用这里的时间、方法名和业务字段把答案写完整。</p></section><article><h3>程序分析每套 4 分：两问分别答什么？</h3><a class="trace-link" href="#learn-program">动手改这三段程序的参数 →</a><table><thead><tr><th>原题</th><th>读代码时抓两个点</th></tr></thead><tbody><tr><th>卷一 · 订单</th><td>① getCreateTime 取<b>事件时间</b>，5 秒是乱序界；水位线大致比已见最大事件时间晚 5 秒。② 每分钟算最近 5 分钟：<code>.window(SlidingEventTimeWindows.of(Time.minutes(5), Time.minutes(1)))</code>。<details class="reason-toggle"><summary>为何最大时间到了 12:05:03 还可能没首算？</summary><p>乱序界为 5 秒时，内置周期策略此时发出的水位线约为 12:04:57.999。它还没有达到 [12:00,12:05) 的最后一毫秒。</p></details></td></tr><tr><th>卷二 · 日志</th><td>① <code>sideOutputLateData(lateTag)</code> 收窗口已清理的超限日志；宽限内可补算。② 删去 <code>allowedLateness</code> 后默认宽限 0，首算后清理，之后到达且所属窗口已清理的数据进 lateTag。<details class="reason-toggle"><summary>为何删掉 allowedLateness 会改变侧流？</summary><p>默认宽限为 0，首算后即清理。过去还能进入宽限期补算的日志，现在若所属窗口都已清理便进入配置的迟到侧流。</p></details></td></tr><tr><th>卷三 · 快照</th><td>① 60000 是目标启动周期 60 秒；30000 是上次<b>完成</b>到下次开始至少休息 30 秒。若第 0 秒开始、第 50 秒完成，最早第 80 秒再开始。② <code>setCheckpointStorage</code> 指定 HDFS 的持久化路径，恢复最近成功快照的元数据、状态及对应源位点。<details class="reason-toggle"><summary>为何要取两个时间点的较大值？</summary><p>第 0 秒开始，上次耗时 50 秒。目标周期给出 60 秒下限，最短休息给出 50＋30＝80 秒下限；只有到 80 秒才同时满足。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-6-2">卷一·程2</a> <a href="index.html#s2-6-1">卷二·程1</a> <a href="index.html#s3-6-1">卷三·程1</a> <a href="index.html#s3-6-2">卷三·程2</a></p></article><article><h3>两个时间窗口，画一遍就能判</h3><a class="trace-link" href="#learn-windows/window">移动事件，亲自判断归窗 →</a><figure><figcaption><b>看图区分长度和步长</b></figcaption><div class="wplot"><div>[0, 4) 分钟</div><div>[2, 6) 分钟</div></div><p>长度 4、步长 2。第 3 分钟的订单落入两个窗口，各算一次。</p></figure><figure><figcaption><b>同一条 10:00:40 的日志，什么时候还能计入？</b></figcaption><p>所属窗 [10:00, 10:01)，允许迟到 10 秒。下面比较的是日志到达时的<b>水位线</b>。</p>
 <div class="axis"><div><b>10:00:55</b><small>尚未首算 → 正常计入</small></div><div><b>10:01:05</b><small>状态还在 → 补算更新</small></div><div><b>10:01:12</b><small>已清理 → 进已配置侧流</small></div></div>
-<p class="chip">按默认事件时间触发器、整秒举例。乱序界 5 秒调的是水位线滞后；宽限 10 秒调的是窗口清理。多个活跃输入的水位线通常取最小值。</p></figure></article><article><h3>卷三判断题的两个边界</h3><p><b>① 工作状态与快照目录：</b>按原卷填 State Backend。结合程序，HashMapStateBackend 管堆上工作状态，RocksDB 是另一类后端；CheckpointStorage 决定该程序把持久化快照写到 HDFS 哪儿。原卷“后端只影响性能”判错。</p><p><b>② 没开周期 Checkpoint：</b>按题设无其他快照，作业失败后无周期检查点可恢复；若已有兼容 Savepoint，仍能手动指定恢复路径。</p><p class="evidence">原题　<a href="index.html#s3-1-2">卷三·填2</a> <a href="index.html#s3-3-5">卷三·判5</a> <a href="index.html#s3-3-6">卷三·判6</a></p></article><article><h3>综合应用每套 12 分：只需分清三行的差别</h3>
+<p class="chip">按默认事件时间触发器、整秒举例。乱序界 5 秒调的是水位线滞后；宽限 10 秒调的是窗口清理。多个活跃输入的水位线通常取最小值。</p></figure></article><article><h3>卷三判断题的两个边界</h3><a class="trace-link" href="#learn-recovery">从一次故障重放理解快照 →</a><p><b>① 工作状态与快照目录：</b>按原卷填 State Backend。结合程序，HashMapStateBackend 管堆上工作状态，RocksDB 是另一类后端；CheckpointStorage 决定该程序把持久化快照写到 HDFS 哪儿。原卷“后端只影响性能”判错。</p><p><b>② 没开周期 Checkpoint：</b>按题设无其他快照，作业失败后无周期检查点可恢复；若已有兼容 Savepoint，仍能手动指定恢复路径。</p><p class="evidence">原题　<a href="index.html#s3-1-2">卷三·填2</a> <a href="index.html#s3-3-5">卷三·判5</a> <a href="index.html#s3-3-6">卷三·判6</a></p></article><article><h3>综合应用每套 12 分：只需分清三行的差别</h3><a class="trace-link" href="#learn-cases">逐条处理三套综合题的业务数据 →</a>
 <div aria-label="综合题答题顺序" class="line"><span>Kafka 接入</span><i>→</i><span>取业务时间<small>设水位线</small></span><i>→</i><span>异常分流</span><i>→</i><span>keyBy 分组</span><i>→</i><span>开窗＋宽限</span><i>→</i><span>聚合写出</span></div>
 <table class="cases"><thead><tr><th>卷别</th><th>分组、窗口、宽限</th><th>异常怎么走</th><th>主流算什么 → 写到哪</th></tr></thead><tbody>
 <tr><th>一 · 门禁</th><td data-label="窗口">楼栋；滚动 3 分；8 秒</td><td data-label="分流">非法卡只进审计侧流</td><td data-label="结果">合法刷卡人次 → Elasticsearch</td></tr>
 <tr><th>二 · 交易</th><td data-label="窗口">商户；滑动 5 分 / 步长 1 分；10 秒</td><td data-label="分流">单笔 &gt;10 万额外告警，仍计入总额</td><td data-label="结果">交易金额求和 → HBase</td></tr>
 <tr><th>三 · 播放</th><td data-label="窗口">视频；滚动 2 分；5 秒</td><td data-label="分流">先按（用户，视频）查 1 秒内重复；重复只进侧流</td><td data-label="结果">有效播放次数 → ClickHouse</td></tr></tbody></table>
 <p><b>侧输出三步：</b><code>OutputTag</code> 定义标签 → <code>ctx.output(tag, x)</code> 发出 → <code>getSideOutput(tag)</code> 取回。主流用 <code>out.collect(x)</code>。窗口自动收超限数据用 <code>sideOutputLateData(tag)</code>。</p>
-<p class="cue"><b>最容易丢分的区别：</b>门禁、播放要排除无效记录；交易要保留大额记录。12 万 + 3 万 = 总额 15 万，另有 1 条告警。播放先用组合键查重，再按视频键计数。</p><p><b>追问怎么答：</b>门禁用 Elasticsearch Sink、交易用 HBase Sink，配 Checkpoint 支撑恢复。交易侧流可在同一处理函数复用判断；共享同一 Source 的 filter 分支也可共用读取。播放缺时间戳可旁路处理；若写库慢，先看 ClickHouse Sink 批写、并发与热点键。</p><p class="evidence">原题　<a href="index.html#s1-7-1">卷一·综1</a> <a href="index.html#s2-7-3">卷二·综3</a> <a href="index.html#s3-7-4">卷三·综4</a></p></article><section class="tier" id="c"><div class="k">最后核对　/　C 级</div><h2>四道局部客观题，记三组对应词</h2></section><article><table><thead><tr><th>看到题干</th><th>写下答案</th></tr></thead><tbody><tr><th>富函数生命周期</th><td><code>RichFunction</code>：open 初始化资源，close 释放，可取 RuntimeContext。</td></tr><tr><th>单独成链 / 开新链</th><td><code>disableChaining()</code> 将当前算子隔离；<code>startNewChain()</code> 从本算子开新链，仍可与兼容下游成链。</td></tr><tr><th>HTTP 管理接口 / 浏览器监控</th><td><code>REST API</code> 用于程序化查询和管理；<code>Web UI</code> 查看执行图、Checkpoint 与背压。</td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-2-5">卷一·选5</a> <a href="index.html#s1-3-2">卷一·判2</a> <a href="index.html#s3-1-5">卷三·填5</a> <a href="index.html#s3-2-7">卷三·选7</a></p></article></main><footer>依据《大数据实时计算（Flink）期末复习题》三套卷及附带评分要点整理。<br><a class="call" href="index.html">需要查原题时，打开逐题讲义 →</a></footer>
+<p class="cue"><b>最容易丢分的区别：</b>门禁、播放要排除无效记录；交易要保留大额记录。12 万 + 3 万 = 总额 15 万，另有 1 条告警。播放先用组合键查重，再按视频键计数。</p><p><b>追问怎么答：</b>门禁用 Elasticsearch Sink、交易用 HBase Sink，配 Checkpoint 支撑恢复。交易侧流可在同一处理函数复用判断；共享同一 Source 的 filter 分支也可共用读取。播放缺时间戳可旁路处理；若写库慢，先看 ClickHouse Sink 批写、并发与热点键。</p><p class="evidence">原题　<a href="index.html#s1-7-1">卷一·综1</a> <a href="index.html#s2-7-3">卷二·综3</a> <a href="index.html#s3-7-4">卷三·综4</a></p></article><section class="tier" id="c"><div class="k">最后核对　/　C 级</div><h2>四道局部客观题，记三组对应词</h2></section><article><a class="trace-link" href="#learn-details">拆开看生命周期、算子链与接口 →</a><table><thead><tr><th>看到题干</th><th>写下答案</th></tr></thead><tbody><tr><th>富函数生命周期</th><td><code>RichFunction</code>：open 初始化资源，close 释放，可取 RuntimeContext。<details class="reason-toggle"><summary>为什么连接适合建在 open？</summary><p>每条记录都需要调用 map，但同一函数实例可以复用同一个客户端。在 open 初始化并在正常 close 时释放，把资源开销从每条记录移到每个实例。</p></details></td></tr><tr><th>单独成链 / 开新链</th><td><code>disableChaining()</code> 将当前算子隔离；<code>startNewChain()</code> 从本算子开新链，仍可与兼容下游成链。<details class="reason-toggle"><summary>从当前算子开启新链会断开哪一段？</summary><p>甲→乙→丙均兼容时，在乙上 startNewChain 可分为 [甲] 和 [乙、丙]；在乙上 disableChaining 则可成为 [甲]、[乙]、[丙]。</p></details></td></tr><tr><th>HTTP 管理接口 / 浏览器监控</th><td><code>REST API</code> 用于程序化查询和管理；<code>Web UI</code> 查看执行图、Checkpoint 与背压。<details class="reason-toggle"><summary>脚本和网页怎样拿到同一个作业状态？</summary><p>客户端通过 REST 发 HTTP 请求得到结构化数据。Web UI 再把运行状况呈现给人看，比如执行图和背压；脚本可以直接消费接口响应。</p></details></td></tr></tbody></table><p class="evidence">原题　<a href="index.html#s1-2-5">卷一·选5</a> <a href="index.html#s1-3-2">卷一·判2</a> <a href="index.html#s3-1-5">卷三·填5</a> <a href="index.html#s3-2-7">卷三·选7</a></p></article></main><footer>依据《大数据实时计算（Flink）期末复习题》三套卷及附带评分要点整理。<br/><a class="call" href="index.html">需要查原题时，打开逐题讲义 →</a></footer>
+
+</div>
 <script>
+
 let previouslyOpen = [];
 window.addEventListener('beforeprint', () => {
   previouslyOpen = [...document.querySelectorAll('details')].map(item => [item, item.open]);
   previouslyOpen.forEach(([item]) => item.open = true);
 });
 window.addEventListener('afterprint', () => previouslyOpen.forEach(([item, open]) => item.open = open));
-</script></body></html>
+
+</script>
+<script>
+(() => {
+"use strict";
+// lessons.js
+const lessons = [
+  {
+    id: "operators", grade: "A", nav: "算子与合流", ref: "a1",
+    title: "一行文本，能变成几条记录？",
+    intro: "输入区只有一条记录。换一个算子，看下游究竟收到几个独立的输出，再判断该用哪种转换。",
+    scenes: [["split","拆词与筛选"],["merge","两路流怎么合"],["route","主流与侧流"]],
+    why: [
+      ["为什么装了两个词还算一条？","下游每收到一条记录就调用一次处理函数。map 返回的整个数组一起交给下游，下游只被调用一次。flatMap 把 Collector 交给你，每调一次 collect 就单独交付一次。"],
+      ["union 为什么要求同型？","合并后，下游用同一个入口接所有元素，解析 Log 的函数应当在每条路径上都收到 Log。connect 保留左右两个入口，因此一侧能接 Order，另一侧能接 Rule。若要按条件配对输出，如按订单号找支付记录，还要定义关联条件。"],
+      ["侧输出会不会自动把记录从主流拿走？","ctx.output(tag, x) 只对指定标签发送。是否还发往主流，取决于是否执行 out.collect(x)。所以一笔大额交易可同时计入总额并告警，非法卡也可只发送到审计流。"]
+    ],
+    memory: "数记录看发出次数；要统一处理选 union，要分别处理选 connect；每个输出口都由代码决定。",
+    quiz: ["一行写着“北京 上海”。要让后面的 keyBy 收到两个独立的城市名，选哪种写法？",1,[
+      ["map 返回含两个城市的数组","数组占一条记录。此时下游的输入类型是数组，还需要再展开才能按单个城市分组。"],
+      ["flatMap 对每个城市调用一次 collect","两次 collect 产生两条字符串记录。下游会分别为北京和上海选键。"],
+      ["filter 判断这一行有没有城市","filter 只能决定是否保留原行。即使条件为真，两个城市仍在同一条记录里。"]
+    ]],
+    oral: ["卷一简答：两个机房的同型日志、订单和规则两路异型数据，各用什么？为什么？","union 汇合同型日志，只需一套解析；connect 保留订单和规则各自的输入入口，规则侧更新状态，订单侧读取它。回答时交代输入条数、类型约束、结果形式和各自场景。"],
+    links: [["s1-1-1","卷一 · 填空 1"],["s1-2-2","卷一 · 单选 2"],["s1-5-1","卷一 · 简答"],["s1-4-1","卷一 · 名词 1"]]
+  },
+  {
+    id: "windows", grade: "A", nav: "时间与窗口", ref: "a2",
+    title: "晚到的日志，还能算进去吗？",
+    intro: "窗口题有两个判断：先用事件自己的时间找窗口，再用它到达时的水位线，判断窗口是否还接收数据。",
+    scenes: [["late","迟到与补算"],["window","滚动、滑动、会话"]],
+    why: [
+      ["为什么用刷卡时刻？","10:02:59 刷卡，10:03:02 才传到程序。按 3 分钟事件时间窗，它属于 [10:00,10:03)；按处理时钟会进入下一窗。事件本身的时间戳让同一笔刷卡重放时仍有相同归属。"],
+      ["为什么需要水位线？","无限流不会宣布“今天这一分钟的数据全部到齐”。水位线给算子一个可用的事件时间进度，用于决定何时先给结果。两个活跃输入一路到 10:05、另一路到 10:02，合流处通常只能承认到 10:02，否则慢路尚可能送来更早的数据。"],
+      ["乱序界与允许迟到分别买到了什么？","乱序界让水位线滞后，使乱序记录有机会赶上首次计算。allowedLateness 则延后清理，首算之后仍可修订结果。若把旧总额 100 与修正后的 120 再相加，会错成 220；下游需要按窗口标识更新。"],
+      ["为什么滑动窗口会把同一条算两次？","每个窗口回答一个独立的问题。第 3 分钟同时属于 [0,4) 和 [2,6)，两个区间的总额都应包含它。窗口边界左闭右开；在第 4 分钟整到达的事件不属于 [0,4)。"]
+    ],
+    memory: "时间戳找窗，水位线首算，宽限留状态；多窗分别判，超限再旁路。",
+    quiz: ["同一条窗内日志，首次结果已经输出，窗口仍在 10 秒宽限内。再来一条时会怎样？",2,[
+      ["直接送迟到侧流","侧流接收的是窗口无法再接纳的记录。只要这个窗口状态还在，就有机会更新它。"],
+      ["延后首次输出，等宽限结束一起给结果","宽限控制清理时刻；本题首次结果已经发出。"],
+      ["更新窗口，并可能再次输出整窗结果","默认事件时间触发器可以补算。下游常需要用键和窗口边界识别这是同一窗口的新值。"]
+    ]],
+    oral: ["卷二简答：整分钟计数、每分钟看最近五分钟、一次连续浏览，三种边界如何确定？","滚动窗按固定长度首尾相接；滑动窗由长度和步长共同确定，相邻窗口可重叠；会话窗依赖同一键的活动间隔，新的活动可能延长或连接会话。"],
+    links: [["s2-2-3","卷二 · 单选 3"],["s2-5-1","卷二 · 简答"],["s2-6-1","卷二 · 程序 1"],["s1-7-1","卷一 · 综合 1"]]
+  },
+  {
+    id: "state", grade: "A", nav: "状态与定时器", ref: "a3",
+    title: "同一台机器，为什么能分别记账？",
+    intro: "让一个子任务依次收到甲、乙、甲三笔交易。观察每次先读到谁的旧值，再看新值写回了哪里。",
+    scenes: [["ledger","键控账本"],["timer","两种时钟"]],
+    why: [
+      ["为什么同一子任务上的两个 key 不串账？","keyBy 先按键分区，同一键的记录交给负责它的子任务。进入键控函数时，框架还会切换当前 key。同一个 ValueState 句柄此刻访问甲的值，下一条是乙就访问乙的值。"],
+      ["什么时候用算子状态？","若一个 Source 实例只想记住自己负责的分片列表，记录的归属是这个实例，无须按商户取值。算子状态也能参加快照，调整并行度时按相应规则重新分配。"],
+      ["为什么增量求平均要记两项？","收到 2、4、9 元，只需维护 sum=15、count=3 即可得均值 5，无需保留全部明细。AggregateFunction 逐笔更新累加器；与 ProcessWindowFunction 联用时，后者可把窗口起止和 key 附在最终结果上。单独全窗 process 时才可遍历原始窗口元素。"],
+      ["定时器回调为什么还要读状态？","设备上报新心跳后，旧截止时间可能已过期。回调要核对当前 key 的最新截止，或收到新心跳时取消旧定时器，避免对正常设备误报。"]
+    ],
+    memory: "状态问“替谁记”，聚合问“要存什么”，定时器问“哪只钟走到了”。",
+    quiz: ["同一并行实例处理甲 2 元、乙 4 元、甲 9 元。按商户用 ValueState 求和，第三笔先读到多少？",0,[
+      ["2 元","第三笔的当前 key 是甲。它取回甲上次的 2 元，写回 11 元，乙的 4 元保持不变。"],
+      ["4 元","4 元属于乙。记录抵达同一实例，并不改变键控状态的逻辑归属。"],
+      ["6 元","6 元是两笔混在一个总账里的值。要得到每个商户的结果必须分别保存它们的状态。"]
+    ]],
+    oral: ["卷二名词：怎样向老师解释一个设备超时定时器？","按设备键注册一个截止时间。机器时钟或水位线达到相应时间，Flink 在该键上下文调用 onTimer；函数读取最近心跳，确认仍超时才发告警。"],
+    links: [["s2-2-4","卷二 · 单选 4"],["s2-2-5","卷二 · 单选 5"],["s2-4-2","卷二 · 名词 2"],["s2-1-4","卷二 · 填空 4"]]
+  },
+  {
+    id: "recovery", grade: "A", nav: "快照与故障恢复", ref: "a4",
+    title: "同一笔重放了，账为什么还能对？",
+    intro: "一次成功快照同时保存状态和读取位置。制造一次故障，比较 Flink 内部的金额与数据库最终可见的金额。",
+    scenes: [["recover","故障与重放"],["barriers","两路屏障对齐"]],
+    why: [
+      ["为什么源位点和算子状态必须配套？","若状态只算到 30 元，源却从下一笔 5 元之后继续，就会漏 5 元。若状态已经是 35 元，源又重读那笔，则多 5 元。两者回到同一逻辑边界才能接着算。"],
+      ["为什么要等两路同编号屏障？","先到屏障的一路已经越过本次边界；另一路可能还有边界前的记录。对齐模式暂缓前一路的屏障后数据，让后一路追上，避免把属于两次快照的影响混在一起。"],
+      ["什么时候用 Checkpoint，什么时候用 Savepoint？","任务意外中断时，要系统自动选最近成功的恢复点，所以通常周期做 Checkpoint。主动升级时，你要指定一个兼容、可长期保留的状态版本，就制作 Savepoint 并保管恢复路径。两者都记录一致状态。"],
+      ["为什么重启策略和两阶段提交都不能替代快照？","fixed-delay 只规定失败后等多久、最多试几次；状态靠快照恢复。事务 Sink 把外部可见结果与成功检查点协调起来；普通追加可能在重放后多写一次。可重放源、一致性快照和可协调提交分别解决三个环节。"]
+    ],
+    memory: "一份恢复点，既有状态也有位点；多输入先对齐，全部确认才成功；落库效果还要看 Sink。",
+    quiz: ["#7 已成功，#8 只收到左路屏障就发生故障。恢复时应该用哪一组？",1,[
+      ["#8 的左路状态加 #7 的右路状态","混合编号会把不同逻辑边界拼在一起，无法说明哪些数据已计入。"],
+      ["#7 的全部状态和对应源位点","#7 是最近成功的完整边界。之后的输入可以重放，不能依靠未完成的 #8。"],
+      ["重启策略中保存的余额","重启策略描述重试方式与次数，业务状态来自快照。"]
+    ]],
+    oral: ["卷三简答：把检查点过程讲成四个动作，补上对齐的理由。","触发并发出带编号屏障 → 在一致边界取快照 → 必要任务持久化且都确认后记为成功 → 故障时恢复状态与源位点并重放。对齐让先到通道不能提前把屏障后数据计入本次快照。"],
+    links: [["s3-2-2","卷三 · 单选 2"],["s3-2-8","卷三 · 单选 8"],["s3-4-1","卷三 · 名词 1"],["s3-5-1","卷三 · 简答"]]
+  },
+  {
+    id: "parallel", grade: "A", nav: "并行、分区与背压", ref: "a5",
+    title: "上游越开越快，为什么还是积压？",
+    intro: "每秒送入 8 条记录。先改计算并行度，再改写库速率，观察到底是哪一段限制了吞吐。",
+    scenes: [["pressure","写库瓶颈"],["partition","记录发往哪里"]],
+    why: [
+      ["并行度增加，为什么不保证更快？","并行度数的是同一算子的副本。增大副本数，只有能均摊给这些副本的工作才会加快。若数据库固定每秒只能写 3 条，前面再多实例，也只能暂时把多余记录堆到缓冲区。"],
+      ["背压为什么向上游传播？","下游来不及消费，先占满有限缓冲区；上游无法继续发出，只能放慢处理，Source 读取速度也可能下降。看到上游背压，沿数据流向下游查写库、热点键与繁忙子任务。"],
+      ["keyBy 和轮询为什么不能任意互换？","计算甲商户总额要求甲的记录能访问同一份键控状态。keyBy 保住同键归属；rebalance 将记录轮流发给各子任务，适合均摊无状态处理。shuffle 让每条记录随机选目的地。"],
+      ["Slot 和并行度为什么不一定相等？","TaskManager 提供 Slot，调度器把子任务放进去。同作业同共享组的不同算子子任务可共用一个 Slot。例如 Source(2)、Map(2)、Sink(4) 在理想共享下可用 4 个 Slot。提交 -p、环境默认值与算子 setParallelism 是常见的三个设置层面。"]
+    ],
+    memory: "并行度数副本，Slot 数资源，分区决定去向；谁最慢，谁限制稳定吞吐。",
+    quiz: ["写库上限 3 条/秒，计算已能处理 8 条/秒，缓冲区已满。只把计算能力翻倍，稳定写入会怎样？",2,[
+      ["增加到 6 条/秒","翻倍的是计算能力，题目给的写库上限仍为 3。"],
+      ["积压数据马上消失","积压要靠消耗速率超过新增速率才能逐步消退。"],
+      ["仍最多约 3 条/秒","瓶颈在 Sink。优化外部写入或使 Sink 的有效处理能力提升，才可能改变这个上限。"]
+    ]],
+    oral: ["卷三判断：出现背压就是丢数据。怎么举一个反例？","写库每秒只接 3 条，上游每秒想送 8 条，多出的记录先占用缓冲，之后在源端积压。可以一条都没丢，却已出现阻塞。"],
+    links: [["s1-2-1","卷一 · 单选 1"],["s3-2-4","卷三 · 单选 4"],["s3-2-6","卷三 · 单选 6"],["s3-7-4","卷三 · 综合 4"]]
+  },
+  {
+    id: "sql", grade: "A", nav: "动态表与 SQL", ref: "a6",
+    title: "来了第三笔订单，结果表多了几行？",
+    intro: "对同一批输入分别做逐笔投影和按城市求和。观察订单条数、结果表行数和变更消息为什么会不同。",
+    scenes: [["table","逐笔查看结果表"]],
+    why: [
+      ["持续查询为什么会修改旧行？","GROUP BY city 把同一城市的多笔订单归到同一个分组。北京第二笔订单进来时，北京这一行已经存在，更新总额就足以表达最新答案。"],
+      ["为什么带更新的表转流要用 changelog？","只给下游一行“北京 50”，下游无法知道该新建一行，还是把“北京 20”改成 50。变更流携带插入、更新或删除的含义。实际输出模式由查询、键与连接器协商。"],
+      ["SELECT、INSERT INTO 和流表转换怎样分工？","SELECT 描述结果怎样算，INSERT INTO 指定将结果送进哪张目标表。输入流可用 fromDataStream 建表；只追加结果可转普通 DataStream，含更新时可用 toChangelogStream。目标系统也要能表达查询产生的变更。"]
+    ],
+    memory: "数原始订单看输入；数聚合行看不同 key；新 key 插入、已有 key 更新。",
+    quiz: ["订单依次来自北京、上海、北京。按城市 GROUP BY 后，第三笔到来时发生什么？",0,[
+      ["仍有两行，北京行更新","北京键已经存在；第三笔只改这个分组的累计值。"],
+      ["出现第三个城市结果行","这个答案适合逐笔投影。聚合结果的一行表示一个城市。"],
+      ["把北京旧总额和新总额再加一次","新总额已经包含旧总额。再加一次会把之前的订单重复计入。"]
+    ]],
+    oral: ["卷一填空：为什么持续查询结果被称为动态表？","输入不断到达时，查询结果关系也随之插入、修改或删除行；同一个时刻可以读取当前结果，后续数据还会令它变化。"],
+    links: [["s1-1-8","卷一 · 填空 8"],["s1-2-8","卷一 · 单选 8"],["s2-2-8","卷二 · 单选 8"],["s3-1-6","卷三 · 填空 6"]]
+  },
+  {
+    id: "program", grade: "B", nav: "三套程序读参数", ref: "b",
+    title: "改一个参数，哪一步跟着变？",
+    intro: "卷一问水位线和滑动窗口，卷二问迟到侧流，卷三问检查点调度。把数字带进时间线，比逐行背代码更可靠。",
+    scenes: [["programWindow","卷一 · 订单"],["programLate","卷二 · 日志"],["schedule","卷三 · 快照"]],
+    why: [
+      ["卷一的 5 秒为什么不能写成窗口宽限？","forBoundedOutOfOrderness 用已见最大事件时间估计可发出的水位线，会影响窗口何时首次触发。允许迟到由窗口上的 allowedLateness 配置，作用于首次触发后的状态保留。"],
+      ["卷二的标签为什么是 Log，主流却是 Stats？","窗口没能接纳的是原始日志，迟到标签要保存 Log。聚合后的主流里是计数结果 Stats。代码片段假定上游已提供时间戳和推进的水位线。"],
+      ["卷三为何同时配内存和 HDFS？","HashMapStateBackend 负责在运行中读写堆上状态，CheckpointStorage 指向故障后还能访问的持久化位置。恢复读取最近成功的元数据及其引用的状态文件，并恢复对应消费位点。若快照文件缺失，只剩目录名也不能恢复。"]
+    ],
+    memory: "先把毫秒换秒，再在时间线上标起点和终点。周期从计划启动看，休息从前次完成看。",
+    quiz: ["第 0 秒启动检查点，第 50 秒完成；目标周期 60 秒，最短休息 30 秒。单并发下最早何时再开始？",1,[
+      ["第 60 秒","计划周期允许第 60 秒开始，但第 50 秒完成后只休息了 10 秒。"],
+      ["第 80 秒","计划下限为 60 秒，休息下限为 50＋30＝80 秒，必须同时满足，取较晚的 80 秒。"],
+      ["第 90 秒","不能直接把 30 秒加在 60 秒周期后。最短休息的起点是上一次完成时刻。"]
+    ]],
+    oral: ["若单次快照耗时超过代码中的 120000 毫秒怎么办？","超过 120 秒超时限制，这次检查点可能失败，不能当作已完成的恢复点。timeout 约束单次尝试，minPause 与 interval 约束调度时机。"],
+    links: [["s1-6-1","卷一 · 程序"],["s2-6-1","卷二 · 程序"],["s3-6-1","卷三 · 程序"]]
+  },
+  {
+    id: "cases", grade: "B", nav: "综合题走一遍", ref: "b",
+    title: "异常记录进了侧流，主流还算它吗？",
+    intro: "逐条送入门禁、交易和播放记录。先预测哪一条要分流，再看主流统计和侧流清单怎样变化。",
+    scenes: [["door","门禁人次"],["trade","交易总额"],["video","播放查重"]],
+    why: [
+      ["刷卡为什么按人次加一？","需求统计有效刷卡次数，所以同一张合法卡刷两次就加二；只统计不同卡数则要另做去重。按楼栋分组后，3 分钟滚动、宽限 8 秒，写 Elasticsearch。"],
+      ["大额交易为什么走两路？","大额是交易的子集。若把它从总额里剔除，告警对了而报表会偏小。把金额判断和两路输出放在同一函数可以复用判断；同一 Source 后另接 filter 分支也能共享读取。按商户做 5 分钟滑动、步长 1 分钟、宽限 10 秒，写 HBase。"],
+      ["播放为什么要分两次组？","同一个视频允许多人同时观看。查重必须用（用户，视频）找同一对的最近上报，随后才按视频汇总有效次数。演示按事件时间顺序输入；若乱序，需按水位线缓冲排序或保留可回查状态。视频用 2 分钟滚动、宽限 5 秒，写 ClickHouse。"],
+      ["写出之后还要考虑什么？","迟到补算会产生同窗的新结果；故障重放也可能重写。根据存储的键和更新能力设计覆盖或提交，配合 Checkpoint 恢复。若出现背压，先定位慢子任务或写库限速，再调批写、并行度或热点分布。"]
+    ],
+    memory: "门禁排除，交易复制，播放先去重再计数；先写统计口径，再选主流与旁路。",
+    quiz: ["同一用户 0.6 秒内依次看视频 V1、V2，按卷三定义该怎样处理？",2,[
+      ["第二次总要进重复侧流","缺少“同一视频”这个条件，按用户独占一份时间会误判。"],
+      ["按视频分组时直接丢第一笔","第一笔是有效事件。按视频分组只解决汇总维度，还不能正确判定某用户的重复上报。"],
+      ["两条都进各自视频的有效计数","查重键分别是（用户,V1）和（用户,V2），没有命中同一组合。"]
+    ]],
+    oral: ["卷三综合：若一条播放日志缺少发生时间，应如何处理？","可先用脏数据侧流单独收集并修复。业务允许时才用接收时间兜底并标记来源；这样分窗代表的是替代时刻，不能还原原始的播放时间。"],
+    links: [["s1-7-2","卷一 · 门禁"],["s2-7-3","卷二 · 交易"],["s3-7-3","卷三 · 播放"]]
+  },
+  {
+    id: "details", grade: "C", nav: "三个 API 易混点", ref: "c",
+    title: "资源、算子链、管理接口，各管哪一步？",
+    intro: "跟着一个子任务从启动到结束，拆开一条算子链，再看浏览器和运维脚本怎样查看同一个作业。",
+    scenes: [["rich","连接的生命周期"],["chain","算子链边界"],["rest","作业监控"]],
+    why: [
+      ["为什么在 open 里建客户端？","open 在每个函数实例启动时调用。把连接留给这个实例处理多条记录复用，可减少反复建连。close 用于正常关闭时释放资源。RuntimeContext 提供实例信息，键控上下文还能访问托管状态。"],
+      ["为什么 startNewChain 和 disableChaining 的边界不同？","前者从当前算子开启新链，合适的下游仍可接到它后面；后者把当前算子独立出来。算子链描述同一任务线程内的连续执行，Slot 共享描述资源摆放，两个维度可以分别配置。"],
+      ["问 HTTP 服务为何写 REST API？","脚本向 REST 端点发送请求获取作业状态或发管理命令，Web UI 则把运行信息展示成人可读的执行图、检查点和背压视图。题目若问页面就答 Web UI，若问 HTTP 服务就答 REST API。"]
+    ],
+    memory: "open 建、处理时用、close 关；新链从我开始、禁链我独立；脚本要接口，人看运行图。",
+    quiz: ["甲 → 乙 → 丙原本可组链，只在乙上调用 startNewChain()，哪种执行图符合条件？",0,[
+      ["[甲] → [乙、丙]","乙与上游断开并成为新链开头，合适的丙仍可接在乙后面。"],
+      ["[甲] → [乙] → [丙] 一定如此","把乙从上下游都隔离更符合 disableChaining。startNewChain 没有要求乙与丙分开。"],
+      ["[甲、乙、丙] 原样保持","新链从乙开始，甲与乙之间已划出边界。"]
+    ]],
+    oral: ["卷一单选：并行度为 4 的富函数，在 open 中创建连接，正常同时运行时有几份客户端？","若每个实例创建一份，就有 4 份。每份由本实例处理的记录复用。普通客户端对象本身不会自动成为可恢复的托管业务状态。"],
+    links: [["s1-2-5","卷一 · 单选 5"],["s1-3-2","卷一 · 判断 2"],["s3-1-5","卷三 · 填空 5"],["s3-2-7","卷三 · 单选 7"]]
+  }
+];
+
+// helpers.js
+function escapeText(value) {
+    return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  }
+  const E = escapeText;
+  const demos = {};
+  function choices(key, label, options) {
+    return `<fieldset class="setting"><legend>${E(label)}</legend><div class="choices">${options.map(([v,name]) => `<button type="button" data-setting="${E(key)}" data-value="${E(v)}" aria-pressed="false">${E(name)}</button>`).join('')}</div></fieldset>`;
+  }
+  function slider(key,label,min,max,unit) {
+    const id='setting-'+key;
+    return `<div class="setting slider-setting"><label for="${id}">${E(label)}　<output data-amount="${key}" for="${id}"></output>${E(unit)}</label><input id="${id}" type="range" min="${min}" max="${max}" step="1" data-input="${key}"></div>`;
+  }
+  function pill(value,kind='') {return `<span class="packet ${kind}">${E(value)}</span>`;}
+  function block(label,content,kind='') {
+    return `<div class="station ${kind}"><div class="station-label">${E(label)}</div><div class="station-body">${content}</div></div>`;
+  }
+  function stamp(value,unit='') {return `<strong class="digit">${E(value)}</strong><span class="digit-unit">${E(unit)}</span>`;}
+  function boxes(...items) {return `<div class="stations">${items.join('')}</div>`;}
+  function listDiagram(...items) {return `<div class="diagram-rows">${items.join('')}</div>`;}
+  function row(label,content){return `<div class="drawing-row"><span class="row-name">${E(label)}</span><div>${content}</div></div>`;}
+  function empty(note='暂无记录') {return `<span class="no-packets">${E(note)}</span>`;}
+  function sequence(label,items,used) {
+    return `<div class="sequence"><span class="row-name">${E(label)}</span><div>${items.map((x,i)=>`<span class="record ${i<used?'seen':''} ${i===used-1?'latest':''}">${E(x)}</span>`).join('<span class="tiny-link" aria-hidden="true"></span>')}</div></div>`;
+  }
+  function gridTable(headers, rows) {
+    return `<div class="inspector-table"><table><thead><tr>${headers.map(h=>`<th scope="col">${E(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${E(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  function result(html, why, code) {return {html,why,code};}
+  function clock(seconds) {
+    const rounded=Math.round(seconds*1000);
+    const sec=Math.floor(rounded/1000);
+    const ms=rounded-sec*1000;
+    const hh=String(Math.floor(sec/3600)).padStart(2,'0');
+    const mm=String(Math.floor(sec/60)%60).padStart(2,'0');
+    const ss=String(sec%60).padStart(2,'0');
+    return `${hh}:${mm}:${ss}${ms?'.'+String(ms).padStart(3,'0'):''}`;
+  }
+  function bitRail(points, position, max) {
+    return `<div class="metric-axis" aria-hidden="true"><div class="meter-fill" style="width:${Math.min(position/max*100,100)}%"></div>${points.map(x=>`<i style="left:${x/max*100}%"></i>`).join('')}</div>`;
+  }
+  function packetRows(names,values) {
+    return listDiagram(...names.map((name,i)=>row(name,values[i].length?values[i].map(v=>pill(v,i===0?'mint':'gold')).join(''):empty())));
+  }
+
+
+// stream.js
+demos.split = {
+    name:"记录如何穿过一个算子", question:"先数外层的记录，再数记录里的词。遇到空行时，这两种数法会得到什么结果？",
+    initial:{operator:"map", line:"红 蓝"},
+    controls() {
+      return choices("operator","选择算子",[["map","map"],["flatMap","flatMap"],["filter","filter"]])+
+        `<div class="setting text-setting"><label for="record-text">输入一条文本</label><input type="text" id="record-text" data-input="line" maxlength="32" autocomplete="off" placeholder="留空试试"><button type="button" class="minor" data-setting="line" data-value="">试空行</button></div>`;
+    },
+    draw(s) {
+      const words=s.line.trim()?s.line.trim().split(/\s+/u):[];
+      const pass=s.line.includes("红");
+      const isMap=s.operator==="map", isFlat=s.operator==="flatMap";
+      const outputs=isMap?[words]:isFlat?words:pass?[s.line]:[];
+      const input=pill(s.line?`“${s.line}”`:"空字符串","input-packet");
+      const tokens=outputs.length?outputs.map(x=>Array.isArray(x)?
+        `<div class="array-packet" aria-label="一条数组记录"><span>[</span>${x.map(w=>`<b>${E(w)}</b>`).join('<i>,</i>')}<span>]</span></div>`:
+        pill(`“${x}”`,"mint")).join(''):empty("未发出记录");
+      const action=isMap?'返回一个数组':isFlat?'逐词 collect':'判断是否含“红”';
+      const scene=`<div class="pipe-line">
+        <div class="pipe-unit"><div class="station-label">输入 · 1 条记录</div><div class="pipe-value">${input}</div></div>
+        <span class="pipe-arrow" aria-hidden="true">→</span>
+        <div class="op-node"><span class="station-label">当前算子</span><strong>${E(s.operator)}</strong><small>${action}</small></div>
+        <span class="pipe-arrow" aria-hidden="true">→</span>
+        <div class="pipe-unit output-unit"><div class="station-label">输出 · ${outputs.length} 条记录</div><div class="pipe-value">${tokens}</div></div>
+      </div><div class="board-key"><i></i> 每个外框代表一条流记录。<span>词按空白切分，空词忽略。</span></div>`;
+      const why=isMap?`这行切出了 ${words.length} 个词。map 只 return 一次，整个数组占一个输出框，下游就处理 1 次。${words.length===0?'空数组也作为一个值发出。':'数组里有几个词都不改变调用次数。'}`:
+        isFlat?`循环找到 ${words.length} 个词，因此 collect 执行 ${words.length} 次，下游收到 ${outputs.length} 条字符串记录。${words.length===0?'空行让循环体一次都未执行。':'此时能直接按单个词 keyBy，再计算词频。'}`:
+        `谓词 line.contains("红") 得到 ${pass?'true':'false'}。${pass?'这一整行按原样通过；流里的值仍是字符串。':'整行被筛掉，因此下游收到 0 条。'} 谓词的布尔值只决定是否放行。`;
+      const code=isMap?'// words(s) 按空白切词并忽略空词\nlines.map(line -> words(line));':
+        isFlat?'// flatMap 函数体\nfor (String word : words(line)) {\n    out.collect(word);\n}':'lines.filter(line -> line.contains("红"));';
+      return result(scene,why,code);
+    }
+  };
+
+  demos.merge = {
+    name:"同样的两路输入，入口怎样变化？",question:"把右侧第二种输入改成规则。订单的处理器能直接把“阈值设置”当成一笔订单吗？",
+    initial:{method:"union",source:"orders",step:0}, steps:3,next:"送入下一条",
+    controls:()=>choices("source","两路数据",[["orders","订单＋订单"],["rules","订单＋规则"]])+choices("method","连接方式",[["union","union"],["connect","connect"]]),
+    draw(s){
+      const rules=s.source==="rules", invalid=rules&&s.method==="union";
+      const data=rules?["右 · 阈值 10 万","左 · 订单 8 万","左 · 订单 12 万"]:["左 · 订单 8 万","右 · 订单 3 万","左 · 订单 12 万"];
+      const seq=sequence("到达顺序",data,invalid?0:s.step);
+      if(invalid){
+        return result(seq+boxes(block("左路",pill("Order","mint")),block("union 类型检查",pill("类型不兼容","warn")),block("右路",pill("Rule","gold"))),
+        "union 需要统一的元素类型。Order 与 Rule 没有在本例中转换成同一类型，所以这个组合不能作为同型流直接运行。切到 connect，再逐条送入。",
+        "// 左路 Order，右路 Rule\norders.keyBy(Order::getShop).connect(rules.keyBy(Rule::getShop))\n      .process(new ShopRuleFunction());");
+      }
+      const union=s.method==="union";
+      const fed=data.slice(0,s.step);
+      const common=fed.map(v=>v.replace(/^[左右] · /,''));
+      const contents=union? packetRows(["统一入口"],[common]):
+        packetRows(["左路 · 订单",rules?"右路 · 规则":"右路 · 订单"],
+          [fed.filter(v=>v.startsWith("左")).map(v=>v.slice(4)),fed.filter(v=>v.startsWith("右")).map(v=>v.slice(4))]);
+      const why=union?(s.step?`下游的一个订单入口已收到 ${s.step} 笔同型订单，共用一套处理逻辑。图中演示一次可能的交错顺序，union 本身不提供全局排序。`:"左右两路都是 Order。即使来自不同机房，下游也能用同一个订单函数处理。送入记录，观察来源标识如何在本例统一入口里消失。"):
+        rules?["两侧按同一商户键连接。规则入口改阈值，订单入口读取该商户阈值；点击送入规则。","右路收到阈值 10 万，只更新规则状态，总交易额仍是 0。","左路的 8 万与已存阈值 10 万比较，进入总额，未达告警条件。","左路 12 万超过当前阈值 10 万，触发告警。规则输入和订单输入各走一个回调。"][s.step]:
+        `connect 给同类型的两个订单流也保留各自入口。当前已处理 ${s.step} 条。需要区分来源时可以这样做；若只想统一汇总，union 更直接。`;
+      const ruleState=rules?row("该商户阈值",pill(s.step?"10 万元":"尚未设置","gold")):"";
+      return result(seq+contents+ruleState+(rules?row("告警输出",s.step>=3?pill("12 万元","gold"):empty("0 条")):""),why,union?"DataStream<Order> all = eastOrders.union(westOrders);":
+        rules?"// 同键的双流处理函数\nprocessElement2(rule, ...)  // 更新规则状态\nprocessElement1(order, ...) // 读取阈值，判断订单":"leftOrders.connect(rightOrders)\n          .map(new TwoOrderHandlers());  // 两个输入方法");
+    },
+    canAdvance:s=>!(s.method==="union"&&s.source==="rules")
+  };
+  demos.route = {
+    name:"把同一笔记录送到两个不同的输出口",question:"商户总额必须包含所有有效交易。如果只在 else 里调用主流 collect，会少算哪一笔？",
+    initial:{policy:"both",amount:12},
+    controls:()=>choices("policy","发送逻辑",[["both","所有交易进总额"],["exclusive","大额只进告警"]])+slider("amount","交易金额",8,13," 万元"),
+    draw(s){
+      const big=s.amount>10;
+      const main=s.policy==="both"||!big;
+      const v=s.amount+" 万元";
+      return result(sequence("输入",["商户甲 · "+v],1)+packetRows(["主流 · 汇总","bigTag · 告警"],[main?[v]:[],big?[v]:[]]),
+        big?`这笔 ${v} 超过 10 万。${main?"先 collect 把金额送进汇总，再 ctx.output 向告警多发一份。两路分别做一件事。":"当前 if/else 只调用 ctx.output，汇总少了这笔金额。它能筛除非法卡，却不满足本题的交易总额口径。"}`:
+          `金额${s.amount===10?"恰好等于":"低于"} 10 万，条件 amount > 100000 为假。这里只调用主流输出，告警为 0 条。`,
+        s.policy==="both"?"out.collect(t);\nif (t.amount > 100000) ctx.output(bigTag, t);":"if (t.amount > 100000) ctx.output(bigTag, t);\nelse out.collect(t);");
+    }
+  };
+
+  function lateDraw(s,program=false){
+    const base=10*3600+60, arrivalWm=base+s.wm, allowance=s.grace;
+    const firstAt=base-.001, cleanAt=firstAt+allowance;
+    const first=arrivalWm>=firstAt, gone=arrivalWm>=cleanAt;
+    const stage=!first?0:gone?2:1;
+    const stages=["等待首次触发","状态保留 · 可以补算","状态已清理"];
+    const stageTrace=`<div class="phases">${stages.map((label,i)=>`<div class="${stage===i?'active':''}"><span>${['首算前','宽限内','清理后'][i]}</span><b>${label}</b></div>`).join('')}</div>`;
+    const header=sequence("目标窗口",["10:00:00 ≤ 事件时间 < 10:01:00"],1)+
+      boxes(block("新到日志的事件时间",pill("10:00:40","input-packet")),block("到达时的水位线",pill(clock(arrivalWm),"gold")));
+    const metrics=boxes(
+      block("已发出的窗口计数",!first?empty("暂未输出"):gone?pill("首次 2","mint"):pill("首次 2","mint")+pill("修正 3","mint")),
+      block("超限侧流 lateTag",gone?pill("10:00:40","gold"):empty("0 条")));
+    const note=!first?`原先的 2 条加上新日志，窗口内现在是 3 条。水位线 ${clock(arrivalWm)} 还没有到达首算边界，所以对外暂时没有结果。`:
+      gone?`窗口已首算输出 2。宽限 ${allowance} 秒，状态在水位线达到 ${clock(cleanAt)} 时清理；现在不能补回这条日志，lateTag 收到 1 条，原计数保持 2。`:
+      `首次结果已经是 2，状态仍保留到 ${clock(cleanAt)}。新日志属于原窗口，计数从 2 变 3，默认事件时间触发器发出更新后的整窗值 3。`;
+    const code=program?
+      `.keyBy(Log::getDeviceId)\n.window(TumblingEventTimeWindows.of(Time.minutes(1)))\n${allowance?".allowedLateness(Time.seconds(10))\n":""}.sideOutputLateData(lateTag)\n.aggregate(new CountAggregate());\nstats.getSideOutput(lateTag).print();`:
+      `首次触发门槛  = 窗口右端 − 1 ms = ${clock(firstAt)}\n清理门槛      = 首次触发门槛 + ${allowance} s = ${clock(cleanAt)}\n当前水位线    = ${clock(arrivalWm)}`;
+    return result(header+stageTrace+metrics+'<div class="board-key">每个位置独立重演同一条日志。一次运行中水位线只会向前推进。</div>',note,code);
+  }
+  function lateModel(program) {
+    return {
+      name:program?"卷二代码 · 删掉宽限的一行":"同一条日志的三种去向",
+      question:"窗内原有 2 条。10:00:40 的新日志到达时，先看水位线和宽限，猜它能否把原窗计数改为 3。",
+      initial:{wm:5,grace:10},
+      controls:()=>slider("wm","到达时水位线相对 10:01:00",-5,14," 秒")+choices("grace","允许迟到",[[10,"保留 10 秒"],[0,"默认 0 秒"]]),
+      draw:s=>lateDraw(s,program)
+    };
+  }
+  demos.late=lateModel(false);
+  demos.programLate=lateModel(true);
+
+  demos.window = {
+    name:"一条事件属于哪些时间段？",question:"红色竖线是这次事件。右端不计入，先猜它落进几个窗口，再查看高亮区间。",
+    initial:{shape:"sliding",minute:5},
+    controls:()=>choices("shape","窗口分配器",[["tumbling","滚动"],["sliding","滑动"],["session","会话"]])+slider("minute","事件时间",3,8," 分"),
+    draw(s) {
+      const session=s.shape==="session", windows=[];
+      if(session){
+        const events=[{t:2},{t:4},{t:8},{t:s.minute,probe:true}].sort((a,b)=>a.t-b.t);
+        for(const ev of events){
+          const last=windows.at(-1);
+          if(last&&ev.t<last.end){last.end=Math.max(last.end,ev.t+2.5);last.active=last.active||!!ev.probe;}
+          else windows.push({start:ev.t,end:ev.t+2.5,active:!!ev.probe});
+        }
+      }else{
+        const slide=s.shape==="tumbling"?4:2;
+        for(let start=0;start<=8;start+=slide) windows.push({start,end:start+4,active:start<=s.minute && s.minute<start+4});
+      }
+      const included=windows.filter(w=>w.active).map(w=>`[${w.start}, ${w.end})`);
+      const rows=windows.map(w=>`<div class="time-lane"><span class="time-span ${w.active?'hit':''}" style="left:${w.start/12*100}%;width:${(w.end-w.start)/12*100}%">[${w.start}, ${w.end})</span><i class="event-pin" style="left:${s.minute/12*100}%"></i></div>`).join('');
+      const description=session?"同一用户原有事件在第 2、4、8 分钟。加入竖线事件，gap＝2.5 分钟，各会话仍可合并。":
+        `同一 key · 窗口长 4 分钟 · 相邻起点相差 ${s.shape==="tumbling"?4:2} 分钟`;
+      const html=`<div class="diagram-title">${E(description)}</div><div class="time-grid"><div class="axis-ticks">${[0,2,4,6,8,10,12].map(t=>`<span>${t}</span>`).join('')}</div>${rows}</div><div class="board-key"><i></i> 高亮窗口包含第 ${s.minute} 分钟这条事件<span>横轴单位：分钟</span></div>`;
+      return result(html,session?`新事件所在会话是 ${included[0]}。相邻活动之间若相隔不到 2.5 分钟，会话会延长或合并。把竖线移到第 6 分钟：4→6 与 6→8 的间隔都为 2，能连接原来的两段。`:
+        `第 ${s.minute} 分钟满足“起点 ≤ t < 右端”的区间有 ${included.length} 个：${included.join('、')}。${s.shape==="tumbling"?"滚动窗口首尾相接，因此边界上的记录也只进一窗。":"同一条交易各在这些窗口内算一次，因为每窗回答的是不同时段的总额。"} `,
+        session?"EventTimeSessionWindows.withGap(Time.seconds(150))":s.shape==="tumbling"?"TumblingEventTimeWindows.of(Time.minutes(4))":"SlidingEventTimeWindows.of(Time.minutes(4), Time.minutes(2))");
+    }
+  };
+
+
+// state-recovery.js
+demos.ledger={
+    name:"一台子任务上的两种记账方法",question:"三个事件都到同一实例。第三次处理甲时，这段逻辑会取回甲的 2 元，还是前两笔合计的 6 元？",
+    initial:{scope:"key",step:0},steps:3,next:"读入下一笔",
+    controls:()=>choices("scope","账本归属",[["key","按商户 key"],["task","本实例一份总账"]]),
+    draw(s){
+      const data=[["甲",2],["乙",4],["甲",9]];
+      const keyed=s.scope==="key", totals={}, counts={};
+      let previous=0, current="", last=0;
+      for(const [who,amount] of data.slice(0,s.step)){
+        current=keyed?who:"总账";
+        previous=totals[current]||0;
+        last=amount;
+        totals[current]=previous+amount;
+        counts[current]=(counts[current]||0)+1;
+      }
+      const html=sequence("同一实例",data.map(([k,n])=>`${k} · ${n} 元`),s.step)+
+        boxes(...(keyed?["甲","乙"]:["总账"]).map(k=>block(keyed?`键控状态 · ${k}`:"算子状态 · 实例 0",stamp(totals[k]||0,"元")+`<small class="stat-sub">${counts[k]||0} 笔</small>`,k===current?"selected":"")))+
+        (s.step?row("本步更新",pill(`${previous} + ${last} = ${totals[current]}`,"gold")):row("待读状态",empty("示例初始值均为 0 元")));
+      const why=s.step?`这笔属于${data[s.step-1][0]}。${keyed?`按照当前 key 读取${current}的旧值 ${previous}`:`这段程序只维护实例的总账，读到前面所有交易之和 ${previous}`}，加 ${last}，写回 ${totals[current]} 元。${!keyed?"算子状态也可设计成保存列表等；本例特意只用一份总额，以显示作用域。":s.step===3?"乙的 4 元仍在乙的账本里。":"另一个 key 的值保持独立。"}`
+        :"甲、乙都分到这里。托管键控状态可以按当前 key 自动切换；实例总账的示例代码则把每笔金额加到同一份状态里。";
+      return result(html,why,keyed?"orders.keyBy(Order::getShop)\n// 键控函数内，ValueState 的读取隐含当前 key\nbalance.update(previousOrZero(balance.value()) + order.amount);":
+        "// 示意：每个并行实例保存一份本地总额\ninstanceTotal += order.amount;\n// 通过 Operator State 在 snapshotState 中保存，恢复时重新装载");
+    }
+  };
+  demos.timer={
+    name:"哪只时钟能唤起 onTimer？",question:"设备甲已经注册 10:00:30 的定时器。现实时间到了，水位线还没到，回调会执行吗？",
+    initial:{clockType:"event",wall:34,water:25},
+    controls:()=>choices("clockType","注册方式",[["event","事件时间"],["wall","处理时间"]])+slider("wall","机器时钟 · 10:00 后",20,40," 秒")+slider("water","水位线 · 10:00 后",20,40," 秒"),
+    draw(s){
+      const event=s.clockType==="event", selected=event?s.water:s.wall, fired=selected>=30;
+      const tracks=[["机器时钟",s.wall,!event],["水位线",s.water,event]].map(([label,v,chosen])=>`<div class="clock-track"><div><b>${label}</b><span>${clock(36000+v)}${chosen?" · 本次依据":""}</span></div>${bitRail([10],v-20,20)}</div>`).join('');
+      return result(`<div class="diagram-title">设备甲 · 截止 10:00:30 · 竖线标出截止时刻</div>${tracks}`+
+        boxes(block("注册的时钟域",pill(event?"事件时间":"处理时间","input-packet")),block("同一时间线重演",pill(fired?"onTimer 已触发":"尚未触发",fired?"mint":"gold"))),
+        `当前定时器只比较${event?"水位线":"机器时钟"}。${clock(36000+selected)} ${fired?"已达到":"还早于"}截止 10:00:30，${fired?"触发后可在甲的键控上下文检查状态并输出告警":"因而仍然等待"}。调整另一只钟不会改变这个结果。每次调整都是重演一个情景。`,
+        event?"ctx.timerService().registerEventTimeTimer(deadline);\n// 水位线达到 deadline 后进入 onTimer":"ctx.timerService().registerProcessingTimeTimer(deadline);\n// 机器时间到期后调度 onTimer");
+    }
+  };
+
+  demos.recover={
+    name:"成功检查点 #7 之后的一笔 5 元",question:"余额 30 元时已经保存 #7，随后处理 5 元并失败。数据库的写入会跟着 Flink 内存一起回滚吗？",
+    initial:{sink:"append",step:0},steps:4,next:s=>["处理 5 元","触发故障并恢复","重放这 5 元","完成新检查点"][s.step]||"已完成",
+    controls:()=>choices("sink","外部写入方式",[["append","普通追加"],["txn","随检查点提交"]]),
+    draw(s){
+      const step=s.step, txn=s.sink==="txn";
+      const state=[30,35,30,35,35][step],nextOffset=[2,3,2,3,3][step];
+      const visible=(txn?[30,30,30,30,35]:[30,35,35,40,40])[step];
+      const pending=txn&&(step===1||step===3);
+      const names=["#7 已成功","读 offset 2","故障恢复","重读 offset 2","#9 已成功"];
+      let why;
+      if(step===0) why="前两笔 10 元、20 元已提交，#7 保存余额 30 元和下一个应读位点 2。现在故障，状态和位点有同一份依据。";
+      if(step===1) why=txn?"Flink 已把 5 元计入余额，事务中暂存 5 元。后续检查点尚未成功，数据库对外仍只显示 30 元。":"5 元已经写入普通追加库，外部可见 35 元；#7 仍只保存 30 元。此时内部最新进度尚未成为成功恢复点。";
+      if(step===2) why=txn?"模拟 #8 尚未成功时失败。从 #7 恢复 30 元和位点 2，失败尝试的未提交事务被处理掉，数据库仍为 30 元。":"从 #7 恢复，内部退回 30 元、下次从位点 2 读。数据库是另一个系统，之前成功追加的 5 元仍可见，所以外部还是 35 元。";
+      if(step===3) why=txn?"同一笔 5 元重新执行，内部回到 35 元，新事务的 5 元仍未公开。之前失败尝试没有给数据库留下可见副本。":"位点 2 再次执行，内部由 30 回到正确的 35 元；外部又追加 5 元，变为 40 元。这就是内部一致、外部重复。";
+      if(step===4) why=txn?"新检查点 #9 成功，Sink 协调提交，数据库从 30 变为 35 元。代码执行过两次，最终可见的这笔 5 元只有一次。":"新检查点 #9 保存了正确的内部余额 35 元，却不会删除普通库先前追加的重复记录，外部停在 40 元。切换事务模式比较同一步。";
+      return result(sequence("恢复过程",names,step+1)+boxes(block("Source · 下个 offset",stamp(nextOffset)),block("Flink · 内部余额",stamp(state,"元")),block("数据库 · 可见合计",stamp(visible,"元"),visible!==state?"accent":"selected"))+
+        row("最近成功快照",pill(step===4?"#9 · 状态 35 / 位点 3":"#7 · 状态 30 / 位点 2","mint"))+
+        (txn?row("待提交事务",pending?pill("5 元待提交","gold"):empty("无待提交金额")):""),
+        why,txn?"可重放 Source → 一致状态快照 → 外部事务随成功检查点提交\n恢复时对未完成事务执行相应的恢复处理。":"可重放 Source → 一致状态快照 → 普通追加写入\n普通外部写入不会因为 Flink 恢复 #7 而自动撤销。");
+    }
+  };
+  demos.barriers={
+    name:"从两条输入中切出同一个快照边界",question:"A 的 #8 先到，A2 的 5 元能否先算进 #8？先找屏障在每条通道中的相对位置。",
+    initial:{step:0},steps:3,next:s=>["接收 A 的屏障","处理 B2 并对齐","确认完成并续算"][s.step]||"已完成",
+    controls:()=>"",
+    draw(s){
+      const t=s.step;
+      const lane=(name,items)=>row(name,items.map(([label,kind])=>pill(label,kind)).join('<span class="flow-tick" aria-hidden="true">→</span>'));
+      const a=lane("通道 A",[["A1 · 10 元","mint"],["#8",t>=1?"gold":""],[`A2 · 5 元${t===1?"（等待）":t===3?"（已算）":""}`,t===3?"mint":t===1?"warn":""]]);
+      const b=lane("通道 B",[["B1 · 20 元","mint"],["B2 · 7 元",t>=2?"mint":""],["#8",t>=2?"gold":""]]);
+      return result(listDiagram(a,b)+boxes(block("当前工作状态",stamp([30,30,37,42][t],"元")),block("#8 的快照值",t>=2?stamp(37,"元"):empty("尚未取得")),block("全作业 #8",pill(t===3?"已完成，可恢复":"未完成",t===3?"mint":"gold"))),
+        ["A1 和 B1 已处理，当前是 30 元。A2 在 A 的屏障之后，B2 在 B 的屏障之前，它们属于不同区段。","A 收到 #8，暂停消费该通道屏障后的 A2。B 的屏障前还有 7 元，所以 B 仍继续消费。","B2 已加入，两个输入同编号屏障到齐，取得局部快照 10＋20＋7＝37 元，可以放行 A。此时还需等待全作业持久化确认。","所有必要任务均已确认，#8 可用于恢复。处理 A2 后工作值变为 42 元，而 #8 的快照仍是 37 元；之后的数据靠重放续算。"][t],
+        "对齐模式：A 的 #8 → 暂缓 A 的屏障后记录\n          B 的 #8 → 取得同一边界的状态\n全部必要确认 → 协调器将 #8 标为完成");
+    }
+  };
+
+
+// system-table.js
+function simulateQueue(seconds, parallel, sinkRate){
+    const inputRate=8, capacity=6;
+    let unread=0, queued=0, written=0, admitted=0, blocked=false, sent=0;
+    for(let sec=0;sec<seconds;sec++){
+      unread+=inputRate;
+      const offered=Math.min(unread,parallel*4);
+      // A write frees one buffer position in the same time interval.
+      admitted=Math.min(offered,capacity-queued+sinkRate);
+      blocked=admitted<offered;
+      sent=Math.min(queued+admitted,sinkRate);
+      queued+=admitted-sent;
+      written+=sent;
+      unread-=admitted;
+    }
+    return {unread,queued,written,admitted,blocked,sent};
+  }
+  demos.pressure={
+    name:"每秒 8 条输入，缓冲最多放 6 条",question:"把计算并行度从 2 调到 4，数据库每秒仍只写 3 条。猜第 3 秒已经落库多少条，还有多少在等？",
+    initial:{parallel:2,sinkRate:3,step:1},steps:6,next:"再过 1 秒",
+    controls:()=>choices("parallel","计算并行度",[[1,"1 个实例"],[2,"2 个实例"],[4,"4 个实例"]])+choices("sinkRate","写库能力",[[3,"3 条/秒"],[8,"8 条/秒"],[12,"12 条/秒"]]),
+    draw(s){
+      const q=simulateQueue(s.step,s.parallel,s.sinkRate);
+      const total=s.step*8;
+      const occupancy=`<div class="buffer-boxes">${Array.from({length:6},(_,i)=>`<span class="${i<q.queued?'occupied':''}" aria-hidden="true">${i<q.queued?'●':'·'}</span>`).join('')}</div>`;
+      const desc=s.step===0?"时间从 0 秒开始，尚无记录。每个实例每秒最多处理 4 条，数据库和缓冲区是独立约束。":
+        `经过 ${s.step} 秒，共产生 ${total} 条：源端等候 ${q.unread} ＋ 缓冲中 ${q.queued} ＋ 已写库 ${q.written} ＝ ${total}。`+
+        (q.blocked?`本秒下游只腾出有限空间，有输入无法送出，形成背压。增加计算副本不会改变 ${s.sinkRate} 条/秒的写库上限。`:
+         q.queued>0?"计算可送出的记录多于本秒落库记录，正在占用缓冲；若持续下去，缓冲满后会反过来限制上游。":
+         q.unread>0?"写库有余量，源端却在积压。本例限制来自计算能力；提升这一级的并行度可增加处理量。":"本轮计算和写库能力都足以跟上输入，没有积压。");
+      return result(`<div class="diagram-title">第 ${s.step} 秒 · 计算上限 ${s.parallel} × 4 = ${s.parallel*4} 条/秒</div>`+
+        boxes(block("Kafka · 未读积压",stamp(q.unread,"条")),block("下游缓冲 · "+q.queued+" / 6",occupancy),block("Sink · 累计写入",stamp(q.written,"条"),"selected"))+
+        row("本秒状态",pill(q.blocked?"缓冲已限制上游":s.step?"本秒可继续发送":"尚未发送",q.blocked?"warn":"mint"))+
+        `<div class="board-key">调整参数会按新条件从第 0 秒重算到当前秒。假设均匀分摊、无丢失与其他开销。</div>`,desc,
+        `输入总数 = ${s.step} × 8 = ${total}\n已落库 + 缓冲 + 源端积压 = ${q.written} + ${q.queued} + ${q.unread}\n稳定吞吐上限 = min(输入速率, 计算能力, 写库能力)`);
+    }
+  };
+  demos.partition={
+    name:"四条交易分给两个子任务",question:"甲的三条交易要维护同一份余额。轮询分发后，某一个子任务还能看见甲的完整历史吗？",
+    initial:{partition:"key",step:0},steps:4,next:"分发下一条",
+    controls:()=>choices("partition","分区方式",[["key","keyBy 商户"],["round","rebalance 轮询"],["random","shuffle 样本"]]),
+    draw(s){
+      const records=["甲①","甲②","乙③","甲④"], targets=[[],[]];
+      const route=s.partition==="key"?[0,0,1,0]:s.partition==="round"?[0,1,0,1]:[1,0,1,1];
+      records.slice(0,s.step).forEach((x,i)=>targets[route[i]].push(x));
+      const reason=s.partition==="key"?"本次示例中甲键分配给子任务 0，乙键分配给子任务 1。同一 key 的历史不会分散，因而可以用键控状态续算。实际实例编号取决于键分区。":
+        s.partition==="round"?"本例为单个发送子任务，按 0、1 轮流发送。负载可以较均匀，但甲的记录会分散，不能依靠这个路由直接维护同一商户的键控余额。":"图中固定展示一次可能的随机分发结果。同一商户可落在不同子任务；下一次随机结果也可能不同。";
+      return result(sequence("输入顺序",records,s.step)+packetRows(["子任务 0","子任务 1"],targets),
+        (s.step?`本步 ${records[s.step-1]} → 子任务 ${route[s.step-1]}。`:"")+reason,
+        s.partition==="key"?"orders.keyBy(Order::getShop)":s.partition==="round"?"orders.rebalance()":"orders.shuffle()");
+    }
+  };
+
+  demos.table={
+    name:"给结果表逐笔喂入订单",question:"第三笔又来自北京。查询如果按城市求和，结果表会增加一行，还是改已有行？",
+    initial:{query:"sum",step:0},steps:4,next:"读下一笔订单",
+    controls:()=>choices("query","持续查询",[["sum","按城市求和"],["project","逐笔投影"]]),
+    draw(s){
+      const events=[["北京",20],["上海",50],["北京",30],["上海",10]], totals=new Map();
+      let oldValue=null;
+      const fed=events.slice(0,s.step);
+      for(const [city,amount] of fed){
+        oldValue=totals.get(city)??null;
+        totals.set(city,(oldValue??0)+amount);
+      }
+      const group=s.query==="sum";
+      const records=group?[...totals]:fed;
+      const html=sequence("输入订单",events.map(([c,a])=>`${c} ${a}`),s.step)+
+        `<div class="table-area"><div><div class="station-label">当前结果表 · ${records.length} 行</div>${records.length?gridTable(["城市",group?"累计金额（元）":"订单金额（元）"],records):empty("等待第一笔订单")}</div>`;
+      let change=[],why="当前结果表是空表。每读一笔都重新观察这一时刻的关系结果。";
+      if(s.step){
+        const [city,amount]=fed.at(-1), current=totals.get(city);
+        if(group&&oldValue!==null){
+          change=[`−U　${city} ${oldValue}`,`+U　${city} ${current}`];
+          why=`${city}已有一行，总额 ${oldValue} ＋ 本次 ${amount} ＝ ${current} 元。行数仍为 ${records.length}。这里用更新前/更新后的一对消息表达同一行变化，若按两笔新增去追加就会重复解释。`;
+        }else{
+          change=[`+I　${city} ${amount}`];
+          why=group?`这是${city}首次出现，为该城市新建一行 ${amount} 元。下一笔同城订单会修改这一行，不会新建同名分组。`:
+            `逐笔投影保留每笔订单的城市和金额，这一笔新增一行。处理 ${s.step} 条订单后已有 ${records.length} 行，重复城市可以出现在不同行。`;
+        }
+      }
+      return result(html+`<div><div class="station-label">本步发给下游的变更</div>${change.length?change.map(x=>pill(x,x.startsWith('−')?'gold':'mint')).join(''):empty("无变更")}</div></div><div class="board-key">+I 插入　 −U 更新前　 +U 更新后<span>此处演示一种变更编码。</span></div>`,
+        why, group?"INSERT INTO city_totals\nSELECT city, SUM(amount)\nFROM orders GROUP BY city;":"INSERT INTO order_details\nSELECT city, amount FROM orders;");
+    }
+  };
+
+  demos.programWindow={
+    name:"已见最大时间何时足以触发五分钟窗？",question:"订单创建于 12:04:59，允许乱序 5 秒。哪一个已见最大时间首次让 [12:00,12:05) 达到触发条件？",
+    initial:{maxSec:3,slide:5},
+    controls:()=>slider("maxSec","已见最大事件时间 · 12:05 后",0,9," 秒")+choices("slide","5 分钟窗口的步长",[[5,"滚动 5 分钟"],[1,"每分钟滑动"]]),
+    draw(s){
+      const end=12*3600+5*60, max=end+s.maxSec, wm=max-5-.001, fired=wm>=end-.001;
+      const memberships=s.slide===5?["[12:00,12:05)"]:["[12:00,12:05)","[12:01,12:06)","[12:02,12:07)","[12:03,12:08)","[12:04,12:09)"];
+      return result(boxes(block("已见最大时间",pill(clock(max),"input-packet")),block("周期发出的水位线",pill(clock(wm),"gold")),block("12:05 结束的窗口",pill(fired?"可以首算":"继续等待",fired?"mint":"gold")))+
+        row("12:04:59 的归属",memberships.map((t,i)=>pill(t,i===0?"mint":"")).join('')),
+        `按题中有界乱序策略，周期发射时 W = 最大事件时间 − 5 秒 − 1 毫秒。此时 W = ${clock(wm)}，${fired?"达到":"尚未达到"}该窗最后一毫秒 12:04:59.999。${s.slide===5?"滚动模式下，这笔订单只属于这一个窗口。":"步长改为 1 分钟后，同一笔订单同时属于下面五个不同起点的窗口，各自等待边界。"} `,
+        `.assignTimestampsAndWatermarks(\n    WatermarkStrategy.<Order>forBoundedOutOfOrderness(Duration.ofSeconds(5))\n        .withTimestampAssigner((e, ts) -> e.getCreateTime()))\n.keyBy(Order::getCity)\n.window(${s.slide===5?"TumblingEventTimeWindows.of(Time.minutes(5))":"SlidingEventTimeWindows.of(Time.minutes(5), Time.minutes(1))"})`);
+    }
+  };
+  demos.schedule={
+    name:"检查点的两个开始条件",question:"目标下次启动在第 60 秒，上次完成后还得休息 30 秒。拖长上次耗时，看由哪条条件决定下一次。",
+    initial:{duration:50},
+    controls:()=>slider("duration","第 0 秒启动，这次快照耗时",5,90," 秒"),
+    draw(s){
+      const rest=s.duration+30, next=Math.max(60,rest);
+      const band=(label,l,r,value,kind)=>`<div class="sched-row"><b>${label}</b><div class="sched-track"><span class="${kind}" style="left:${l/120*100}%;width:${(r-l)/120*100}%"></span></div><output>${value} 秒</output></div>`;
+      return result(`<div class="diagram-title">单并发 · 目标周期 60 秒 · 最短休息 30 秒</div>`+
+        band("前次执行",0,s.duration,s.duration,"scheduled")+band("完成后休息",s.duration,rest,rest,"waiting")+band("计划下次",0,60,60,"planned")+
+        row("最早下次启动",pill(`max(60, ${s.duration} + 30) = ${next} 秒`,"mint")),
+        `从第 0 秒算，到第 60 秒才满足周期；从第 ${s.duration} 秒完成算，到第 ${rest} 秒才满足休息。需要同时过两道门，所以理想最早第 ${next} 秒启动。${rest===60?"此处两条限制恰好同时满足。":rest>60?"这次限制来自最短休息。":"这次限制来自周期。"} 条带右端标的是到达时刻。`,
+        "env.enableCheckpointing(60000);\nenv.getCheckpointConfig().setMinPauseBetweenCheckpoints(30000);\nenv.getCheckpointConfig().setCheckpointTimeout(120000);\n// 状态远端持久化位置\nenv.getCheckpointConfig().setCheckpointStorage(\"hdfs:///flink/checkpoints\");");
+    }
+  };
+
+
+// applications.js
+demos.door={
+    name:"同一楼栋内刷三次，统计多少人次？",question:"合法卡同一人刷两次，陌生卡刷一次。人次、不同卡数和非法记录数分别应怎样数？",
+    initial:{step:0},steps:3,next:"刷下一张卡",controls:()=>"",
+    draw(s){
+      const data=[["卡 07",true],["卡 07",true],["未知卡",false]], fed=data.slice(0,s.step);
+      const valid=fed.filter(x=>x[1]).length, invalid=fed.filter(x=>!x[1]);
+      return result(sequence("A 楼输入",data.map(([card])=>card),s.step)+
+        boxes(block("A 楼 · 合法人次",stamp(valid,"人次"),"selected"),block("invalidTag · 审计",invalid.length?pill("未知卡","gold"):empty("0 条")))+
+        row("窗口与落库",pill("3 分钟滚动")+" → "+pill("宽限 8 秒")+" → "+pill("Elasticsearch")),
+        ["同楼、同一事件时间窗，以合法刷卡人次为指标。取身份有效性后，再决定写主流还是侧流。图中显示尚在窗口内的累计值。","查卡号表，卡 07 有效，主流入窗一次，A 楼计 1 人次。","仍是同一张卡，但本题数刷卡人次，两次有效刷卡应计为 2；若要求不同卡数才需要去重。","未知卡无法作为合法入场，写 invalidTag 后停止这次主流输出，统计保持 2，侧流增加 1 条。"][s.step],
+        "// 分流函数体示意\nif (!isValid(card)) { ctx.output(invalidTag, r); return; }\nout.collect(r);\n// 主流按楼栋 → 3 分钟滚动窗 → 宽限 8 秒 → 计数 → ES");
+    }
+  };
+  demos.trade={
+    name:"同一商户两笔订单，总额与告警各多少？",question:"第二笔 3 万元。把第一笔设为 10 万或 12 万，分别猜总额和告警条数。",
+    initial:{first:12,step:0},steps:2,next:"送入下一笔",
+    controls:()=>choices("first","第一笔金额",[[10,"10 万元"],[12,"12 万元"]]),
+    draw(s){
+      const data=[s.first,3],fed=data.slice(0,s.step),sum=fed.reduce((a,b)=>a+b,0),big=fed.filter(v=>v>10);
+      return result(sequence("商户甲",data.map(v=>`${v} 万元`),s.step)+
+        boxes(block("此窗口 · 主流总额",stamp(sum,"万元"),"selected"),block("bigTag · 告警清单",big.length?big.map(v=>pill(`${v} 万元`,"gold")).join(''):empty("0 条")))+
+        row("窗口与落库",pill("近 5 分钟 / 步长 1 分钟")+" → "+pill("宽限 10 秒")+" → "+pill("HBase")),
+        s.step===0?"同商户的两笔都落在演示的这个窗口。每一笔先进入总额；额外判断金额是否超过阈值，再决定是否告警。":
+        `本窗已收 ${s.step} 笔，${fed.join(' ＋ ')} ＝ ${sum} 万元。${s.first===10?"第一笔恰为 10 万，严格大于条件不成立。":"第一笔 12 万既是有效交易，也超过阈值，因此同时进入主流和告警。"} 告警 ${big.length} 条。`,
+        "out.collect(t);  // 每笔有效交易都做总额\nif (t.amount > 100000) ctx.output(bigTag, t);\n// 商户键 → 滑动窗(5 分钟, 1 分钟) → 宽限 10 秒 → 求和 → HBase");
+    }
+  };
+  demos.video={
+    name:"两次 keyBy 做的是两件事",question:"两个用户在 1 秒内看同一视频。若去重只记视频 ID，谁的有效播放会被误删？",
+    initial:{group:"pair",step:0},steps:4,next:"送入下一次播放",
+    controls:()=>choices("group","用于查重的键",[["pair","用户＋视频"],["single","尝试仅用视频"]]),
+    draw(s){
+      const data=[["甲","V1",0],["甲","V1",600],["乙","V1",700],["甲","V2",850]];
+      const last=new Map(),counts=new Map(),bad=[]; let trace="";
+      for(const [user,video,t] of data.slice(0,s.step)){
+        const key=s.group==="pair"?`${user}/${video}`:video;
+        const old=last.get(key), dup=old!==undefined&&t-old<1000;
+        if(dup){
+          bad.push(`${user}/${video} · ${t} ms`);
+          trace=`本次键 ${key} 上次有效时间 ${old} ms，新时间 ${t} ms，差 ${t-old} ms，小于 1 秒，发往重复侧流。`;
+        }else{
+          last.set(key,t);
+          counts.set(video,(counts.get(video)||0)+1);
+          trace=`本次键 ${key} 没有 1 秒内的有效记录，保留主流。此后按视频分组，${video} 加 1。`;
+        }
+      }
+      if(s.group==="single"&&s.step>=3)trace+=" 仅用视频作查重键，乙的有效 V1 播放也被误删。换回组合键比较。";
+      return result(sequence("有序播放",data.map(([u,v,t])=>`${u}/${v} · ${t}ms`),s.step)+
+        boxes(block("主流按视频汇总",counts.size?[...counts].map(([v,n])=>pill(`${v} × ${n}`,"mint")).join(''):empty()),block("侧流 · 异常播放",bad.length?bad.map(x=>pill(x,"gold")).join(''):empty("0 条")))+
+        row("查重状态 · 最近有效时间",last.size?[...last].map(([k,v])=>pill(`${k} = ${v}ms`)).join(''):empty("尚未写入")),
+        s.step?trace:"按事件时间顺序输入，同一窗口内以最近有效上报为参照。在正确的组合键下，甲/V1 与乙/V1 拥有两份独立的查重时间。",
+        `${s.group==="pair"?"keyBy(用户, 视频)":"keyBy(视频)   // 对照：会把不同用户混在一起"}\n→ 有状态查重；重复走侧流，有效发主流\n→ keyBy(视频) → 2 分钟滚动窗 → 宽限 5 秒 → 计数 → ClickHouse`);
+    }
+  };
+
+  demos.rich={
+    name:"建立一次连接，处理几条记录？",question:"同一个子任务接连处理两条记录。若在每条记录到达时重建连接，共会建立几次？",
+    initial:{logic:"reuse",step:0},steps:3,next:s=>["处理第 1 条","处理第 2 条","正常关闭"][s.step]||"已关闭",
+    controls:()=>choices("logic","连接放在哪里",[["reuse","open 中建立并复用"],["per","每条记录都新建"]]),
+    draw(s){
+      const reuse=s.logic==="reuse", rows=Math.min(s.step,2), opened=reuse?1:rows;
+      return result(sequence("单个实例",["启动","记录 1","记录 2","结束"],s.step+1)+
+        boxes(block("已处理",stamp(rows,"条")),block("累计建连",stamp(opened,"次")),block("当前实例",pill(s.step===3?"正常结束":reuse?"持有一个可复用连接":"处理结束后释放单次连接",s.step===3?"":"mint"))),
+        reuse?`本实例进入 open 时建立一次连接。${s.step===3?"正常结束后调用 close 释放。":`已处理 ${rows} 条记录，仍可复用同一连接。`} 并行度为 4 时，正常同时启动的 4 个实例会各建一份。`:
+        `这里有意选择“每条记录新建并关闭”的实现，已处理 ${rows} 条，所以累计建立 ${opened} 次。富函数的生命周期提供跨记录复用资源的位置。`,
+        reuse?"open(...)  → 为当前实例建立客户端\nmap(value) → 复用客户端\nclose()    → 正常退出时释放":"map(value) → 建立客户端、处理本条、关闭客户端");
+    }
+  };
+  demos.chain={
+    name:"乙算子前后，哪一段仍共用线程？",question:"在乙上开始新链时，乙还能与丙串在同一个任务线程中吗？",
+    initial:{chain:"start"},
+    controls:()=>choices("chain","乙上的配置",[["auto","默认可组链"],["start","startNewChain"],["disable","disableChaining"]]),
+    draw(s){
+      const groups=s.chain==="auto"?[["甲","乙","丙"]]:s.chain==="start"?[["甲"],["乙","丙"]]:[["甲"],["乙"],["丙"]];
+      return result(`<div class="diagram-title">三者并行度相同，forward 相连，满足其他组链条件。只画一个并行分支。</div>`+
+        boxes(...groups.map((g,i)=>block(`任务线程 ${i+1}`,g.map(x=>pill(x,"mint")).join(' → ')))),
+        s.chain==="auto"?"三个兼容算子在一个任务线程中顺次执行，交接记录时省去任务之间传输的部分开销。":
+        s.chain==="start"?"乙切断与甲的链，成为新链开头。乙和下游丙仍满足组链条件，所以出现在第二个框中。":
+        "乙前、乙后都有链边界，乙独占一条链。拆链有助观察或隔离慢算子，也可能增加传输开销。",
+        s.chain==="auto"?"stream.map(甲).map(乙).map(丙)":`stream.map(甲).map(乙).${s.chain==="start"?"startNewChain":"disableChaining"}().map(丙)`);
+    }
+  };
+  demos.rest={
+    name:"同一次作业检查，谁发请求、谁显示？",question:"题干问“HTTP 服务”和问“打开页面看背压”，答案分别对应哪一层？",
+    initial:{actor:"ui"},
+    controls:()=>choices("actor","查看方式",[["ui","人在浏览器中看"],["script","运维脚本读取"]]),
+    draw(s){
+      const ui=s.actor==="ui";
+      return result(`<div class="diagram-title">模拟只读查询 · 示例作业处于 RUNNING</div>`+
+        boxes(block("请求方",pill(ui?"浏览器 · Web UI":"监控脚本","input-packet")),block("服务端入口",pill("REST API","gold")),block("看到的结果",ui?pill("运行中的作业列表","mint"):pill('JSON · RUNNING',"mint"))),
+        ui?"Web UI 调用服务端接口，再将状态、执行图和监控信息渲染成人可读的页面。题目强调“可视化查看”时写 Web UI。":
+        "脚本把同一类 HTTP 响应解析成结构化字段，可继续做监控。题目强调“提交、取消、查询作业的 HTTP 服务”时写 REST API。",
+        ui?"Web UI → HTTP → Flink REST 服务 → 状态数据 → 页面":"GET /jobs/overview\n// 脚本读取响应中的作业状态字段");
+    }
+  };
+
+
+// ui.js
+const byId = id=>document.getElementById(id);
+  const gradeName={A:"整卷核心",B:"程序与综合",C:"局部考点"};
+  const smallScreen=window.matchMedia("(max-width:760px)");
+  const sceneState=new Map(), chosenAnswers=new Map(), solved=new Set();
+  let lesson=null, sceneId="", lab=null, covered=false, learning=false, drawerOpen=false;
+  let lastClass="#learn-operators";
+
+  function lessonNumber(item){
+    return item.grade+(lessons.filter(x=>x.grade===item.grade).indexOf(item)+1);
+  }
+  function lessonHash(item,name=item.scenes[0][0]){
+    return "#learn-"+item.id+(name===item.scenes[0][0]?"":"/"+name);
+  }
+  function storedDrawer(){
+    if(smallScreen.matches)return false;
+    try{return localStorage.getItem("flink-study.directory.desktop")!=="closed";}catch{return true;}
+  }
+  function setDrawer(open,remember=false){
+    drawerOpen=learning&&open;
+    const mobile=smallScreen.matches;
+    byId("lesson-menu").hidden=!drawerOpen;
+    byId("studio").classList.toggle("folded",!drawerOpen);
+    byId("drawer-button").setAttribute("aria-expanded",String(drawerOpen));
+    byId("drawer-button").querySelector("span").textContent=drawerOpen&&!mobile?"收起目录":"目录";
+    byId("drawer-button").setAttribute("aria-label",drawerOpen?"收起学习目录":"展开学习目录");
+    byId("menu-shade").hidden=!(drawerOpen&&mobile);
+    byId("workspace").inert=drawerOpen&&mobile;
+    document.body.style.overflow=drawerOpen&&mobile?"hidden":"";
+    if(remember&&!mobile)try {localStorage.setItem("flink-study.directory.desktop",open?"open":"closed");} catch {}
+  }
+  function closeMobileDrawer(returnFocus){
+    if(!smallScreen.matches||!drawerOpen)return;
+    setDrawer(false);
+    if(returnFocus)byId("drawer-button").focus({preventScroll:true});
+  }
+  function buildMenu(){
+    byId("lesson-links").innerHTML=Object.entries(gradeName).map(([grade,label])=>{
+      const entries=lessons.filter(l=>l.grade===grade).map(l=>
+        `<a href="${lessonHash(l)}" data-lesson="${l.id}"><span class="num">${lessonNumber(l)}</span><span>${E(l.nav)}</span><span class="answered-mark" aria-label="本次已答对" hidden>✓</span></a>`).join('');
+      return `<div class="menu-group grade-${grade.toLowerCase()}"><i aria-hidden="true"></i>${grade} 级 · ${label}</div>${entries}`;
+    }).join('');
+  }
+  function updateMenu(){
+    byId("lesson-links").querySelectorAll("a").forEach(a=>{
+      if(lesson?.id===a.dataset.lesson)a.setAttribute("aria-current","page");
+      else a.removeAttribute("aria-current");
+      a.querySelector(".answered-mark").hidden=!solved.has(a.dataset.lesson);
+    });
+    byId("attempt-stat").hidden=chosenAnswers.size===0;
+    byId("attempt-stat").textContent=`本次答对 ${solved.size} / ${lessons.length} 道迁移题`;
+  }
+  function updateAnswer(){
+    const [prompt,correct,options]=lesson.quiz;
+    const selected=chosenAnswers.get(lesson.id);
+    byId("practice-prompt").textContent=prompt;
+    const buttons=byId("answer-options").querySelectorAll("button");
+    buttons.forEach((b,i)=>{
+      b.classList.toggle("correct-choice",i===selected&&i===correct);
+      b.classList.toggle("wrong-choice",i===selected&&i!==correct);
+      b.setAttribute("aria-pressed",String(i===selected));
+    });
+    const feedback=byId("answer-feedback");
+    feedback.hidden=selected===undefined;
+    feedback.classList.toggle("retry",selected!==undefined&&selected!==correct);
+    feedback.textContent=selected===undefined?"":(selected===correct?"答对了。":"再推一步。")+options[selected][1];
+  }
+  function renderLesson(){
+    const i=lessons.indexOf(lesson);
+    byId("workspace-title").textContent=lesson.title;
+    byId("lesson-grade").textContent=lessonNumber(lesson);
+    byId("lesson-context").textContent=gradeName[lesson.grade]+"　/　"+lesson.nav;
+    byId("lesson-intro").textContent=lesson.intro;
+    byId("ref-summary").href="#"+lesson.ref;
+    byId("why-list").innerHTML=lesson.why.map(([q,a],j)=>`<details${j===0?" open":""}><summary>${E(q)}</summary><p>${E(a)}</p></details>`).join('');
+    byId("lesson-memory").textContent=lesson.memory;
+    byId("answer-options").innerHTML=lesson.quiz[2].map(([v],n)=>`<button type="button" data-answer="${n}" aria-pressed="false"><span>${String.fromCharCode(65+n)}</span> ${E(v)}</button>`).join('');
+    byId("oral").open=false;
+    byId("oral-prompt").textContent=lesson.oral[0];
+    byId("oral-answer").textContent=lesson.oral[1];
+    byId("question-refs").innerHTML=lesson.links.map(([anchor,text])=>`<a href="index.html#${anchor}">${E(text)} ↗</a>`).join('');
+    const prev=byId("prev-lesson"), next=byId("next-lesson");
+    prev.hidden=i===0;
+    if(i>0){prev.href=lessonHash(lessons[i-1]);prev.textContent="← "+lessons[i-1].nav;}
+    next.href=i<lessons.length-1?lessonHash(lessons[i+1]):"#quiz";
+    next.textContent=i<lessons.length-1?"下一课 · "+lessons[i+1].nav+" →":"去做七题型闭卷验收 →";
+    updateAnswer();
+    updateMenu();
+  }
+  function renderScene(){
+    lab=demos[sceneId];
+    if(!sceneState.has(sceneId))sceneState.set(sceneId,{...lab.initial});
+    byId("scenario-links").innerHTML=lesson.scenes.length>1?lesson.scenes.map(([key,name])=>
+      `<a href="${lessonHash(lesson,key)}"${key===sceneId?' aria-current="page"':''}>${E(name)}</a>`).join(''):"";
+    byId("scenario-links").hidden=lesson.scenes.length===1;
+    byId("bench-title").textContent=lab.name;
+    byId("settings").innerHTML=lab.controls();
+    byId("predict-question").textContent=lab.question;
+    byId("code-details").open=false;
+    covered=false;
+    paint(false);
+  }
+  function showCover(){
+    byId("board").hidden=covered;
+    byId("covered-board").hidden=!covered;
+    byId("observed").hidden=covered;
+    byId("code-details").hidden=covered;
+    byId("cover-result").textContent=covered?"显示结果":"先猜再看";
+    byId("cover-result").setAttribute("aria-pressed",String(covered));
+  }
+  function paint(discrete=true){
+    const s=sceneState.get(sceneId), rendered=lab.draw(s);
+    for(const el of byId("settings").querySelectorAll("[data-setting]")){
+      el.setAttribute("aria-pressed",String(String(s[el.dataset.setting])===el.dataset.value));
+    }
+    for(const el of byId("settings").querySelectorAll("[data-input]")){
+      const key=el.dataset.input;
+      if(el.value!==String(s[key]))el.value=String(s[key]);
+      const output=byId("settings").querySelector(`[data-amount="${key}"]`);
+      if(output)output.textContent=s[key];
+    }
+    const board=byId("board");
+    board.classList.toggle("stepped",discrete);
+    board.innerHTML=rendered.html;
+    byId("observed-text").textContent=rendered.why;
+    byId("lab-code").textContent=rendered.code;
+    byId("reset-scene").disabled=Object.keys(lab.initial).every(k=>lab.initial[k]===s[k]);
+    const steppable=lab.steps!==undefined && (!lab.canAdvance || lab.canAdvance(s));
+    byId("play-steps").hidden=!steppable;
+    const reset=byId("reset-scene");
+    const resetHost=byId(steppable?"playbar":"bench-tools");
+    if(reset.parentElement!==resetHost)resetHost.append(reset);
+    reset.textContent=steppable?"↺　重置本实验":"↺";
+    byId("playbar").hidden=!steppable;
+    if(steppable){
+      byId("step-index").textContent=`${s.step} / ${lab.steps} 步`;
+      byId("step-back").disabled=s.step===0;
+      byId("step-next").disabled=s.step===lab.steps;
+      const verb=typeof lab.next==="function"?lab.next(s):lab.next;
+      byId("step-next").textContent=s.step===lab.steps?"已到最后一步":verb+" →";
+    }
+    showCover();
+  }
+  function setValue(key,raw,discrete){
+    if(!Object.hasOwn(lab.initial,key))return;
+    const s=sceneState.get(sceneId);
+    const v=typeof lab.initial[key]==="number"?Number(raw):String(raw);
+    if(v===s[key])return;
+    s[key]=v;
+    paint(discrete);
+  }
+  function changeStep(by){
+    const s=sceneState.get(sceneId);
+    if(lab.steps===undefined || (lab.canAdvance&&!lab.canAdvance(s)))return;
+    s.step=Math.min(Math.max(0,s.step+by),lab.steps);
+    paint(true);
+  }
+  function go(initial=false){
+    const hash=location.hash.slice(1);
+    const wasLearning=learning;
+    const isClass=!hash||hash.startsWith("learn-");
+    learning=isClass;
+    byId("study-bar").hidden=false;
+    byId("study-skip").hidden=!isClass;
+    byId("studio").hidden=!isClass;
+    byId("review-sheet").hidden=isClass;
+    byId("drawer-button").hidden=!isClass;
+    for(const [id,active] of [["mode-learn",isClass],["mode-review",!isClass]]){
+      if(active)byId(id).setAttribute("aria-current","page");
+      else byId(id).removeAttribute("aria-current");
+    }
+    if(!isClass){
+      setDrawer(false);
+      document.title="Flink 考前速记｜三套卷考点分级";
+      const oldAnchor=document.getElementById(hash);
+      if(oldAnchor&&byId("review-sheet").contains(oldAnchor))oldAnchor.scrollIntoView({block:"start"});
+      else window.scrollTo(0,0);
+      return;
+    }
+    const [slug,sub]=hash.replace(/^learn-/,"").split("/");
+    const target=lessons.find(l=>l.id===slug)||lessons[0];
+    const child=target.scenes.find(([key])=>key===sub)?.[0]||target.scenes[0][0];
+    const different=target!==lesson;
+    lesson=target;
+    sceneId=child;
+    lastClass=lessonHash(target,child);
+    byId("mode-learn").href=lastClass;
+    document.title=`${lesson.nav}｜Flink 动手复习`;
+    if(initial||!wasLearning)setDrawer(storedDrawer());
+    else closeMobileDrawer(false);
+    if(different||!wasLearning)renderLesson();
+    renderScene();
+    if(different||!wasLearning||initial)window.scrollTo(0,0);
+  }
+
+  byId("settings").addEventListener("click",e=>{
+    const b=e.target.closest("button[data-setting]");
+    if(b)setValue(b.dataset.setting,b.dataset.value,true);
+  });
+  function onInput(e){
+    const el=e.target;
+    if(el.matches("[data-input]")&&!e.isComposing)setValue(el.dataset.input,el.value,false);
+  }
+  byId("settings").addEventListener("input",onInput);
+  byId("settings").addEventListener("compositionend",onInput);
+  byId("reset-scene").addEventListener("click",()=>{
+    sceneState.set(sceneId,{...lab.initial});
+    covered=false;
+    paint(false);
+  });
+  byId("step-back").addEventListener("click",()=>changeStep(-1));
+  byId("step-next").addEventListener("click",()=>changeStep(1));
+  byId("cover-result").addEventListener("click",()=>{covered=!covered;showCover();});
+  byId("uncover").addEventListener("click",()=>{
+    covered=false;
+    showCover();
+    byId("cover-result").focus({preventScroll:true});
+  });
+  byId("answer-options").addEventListener("click",e=>{
+    const b=e.target.closest("button[data-answer]");
+    if(!b)return;
+    const n=Number(b.dataset.answer);
+    chosenAnswers.set(lesson.id,n);
+    if(n===lesson.quiz[1])solved.add(lesson.id);
+    updateAnswer();
+    updateMenu();
+  });
+  byId("drawer-button").addEventListener("click",()=>{
+    setDrawer(!drawerOpen,true);
+    if(smallScreen.matches&&drawerOpen)byId("lesson-links").querySelector('[aria-current="page"]')?.focus({preventScroll:true});
+  });
+  byId("lesson-links").addEventListener("click",e=>{if(e.target.closest("a"))closeMobileDrawer(true);});
+  byId("close-menu").addEventListener("click",()=>closeMobileDrawer(true));
+  byId("menu-shade").addEventListener("click",()=>closeMobileDrawer(true));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMobileDrawer(true);});
+  smallScreen.addEventListener("change",()=>setDrawer(storedDrawer()));
+  byId("study-skip").addEventListener("click",e=>{
+    e.preventDefault();
+    byId("workspace-title").focus();
+  });
+  document.querySelector(".study-bar").addEventListener("click",e=>{
+    if(e.target.closest("a"))closeMobileDrawer(false);
+  });
+  window.addEventListener("hashchange",()=>go());
+  buildMenu();
+  go(true);
+
+})();
+</script>
+</body></html>
